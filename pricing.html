@@ -130,7 +130,7 @@
 .sh footer{background:var(--night);color:#8D9BB3;border-top:1px solid rgba(183,196,216,.14);padding:30px 0;font-size:14px}
 .sh footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
 .sh footer img{height:24px}
-.sh footer .fl{display:flex;gap:22px}
+.sh footer .fl{display:flex;gap:10px 22px;flex-wrap:wrap}
 .sh footer a:hover{color:#fff}
 /* stats */
 .sh .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -242,6 +242,10 @@
   .sh .tier,.sh .demo{grid-template-columns:1fr;gap:20px}
   .sh .fgrid,.sh .cards3{grid-template-columns:1fr}
   .sh .cmp td:not(:first-child),.sh .cmp th:not(:first-child){width:auto}
+}
+@media (max-width:480px){
+  .sh .cmp{font-size:13px}
+  .sh .cmp td,.sh .cmp th{padding-left:6px;padding-right:6px}
 }
 </style>
 </head>
