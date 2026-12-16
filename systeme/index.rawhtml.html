@@ -152,12 +152,24 @@
 .sh .step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ondark);color:var(--night);font-family:Manrope,Inter,sans-serif;font-weight:800;margin-bottom:14px}
 .sh .step h3{font-size:20px;margin-bottom:8px}
 .sh .step p{color:#B7C4D8;font-size:15.5px}
+.sh .areas{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sh .area{background:rgba(255,255,255,.04);border:1px solid rgba(183,196,216,.16);border-radius:16px;padding:22px}
+.sh .area h3{font-size:18px;margin:0 0 10px;color:#fff}
+.sh .area ul{list-style:none;margin:0;padding:0}
+.sh .area li{color:#B7C4D8;font-size:14.5px;padding:4px 0;border-top:1px solid rgba(183,196,216,.10)}
+.sh .area li:first-child{border-top:0}
+.sh .aicards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:34px}
+.sh .aic{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.sh .aic .n{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--ui);text-transform:uppercase}
+.sh .aic h3{font-size:20px;margin:8px 0 8px}
+.sh .aic p{color:var(--muted);font-size:15.5px}
 .sh .never{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .sh .never div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-size:16px;font-weight:500}
 .sh .never div:before{content:"Never ";color:var(--ui);font-weight:700}
 @media (max-width:860px){
   .sh .stats{grid-template-columns:repeat(2,1fr)}
-  .sh .prompts,.sh .steps,.sh .never,.sh .calc{grid-template-columns:1fr}
+  .sh .prompts,.sh .steps,.sh .never,.sh .calc,.sh .aicards{grid-template-columns:1fr}
+  .sh .areas{grid-template-columns:repeat(2,1fr)}
   .sh .stat b{font-size:30px}
   .sh nav .links a.hide{display:none}
   .sh .mock{grid-template-columns:1fr}
@@ -249,30 +261,31 @@
   <div class="eyebrow">One app for Amazon sellers</div>
   <h1>Move faster.<span>Stay in control.</span></h1>
   <div class="fine" style="font-weight:700;color:var(--ui);margin:0 0 12px">Opening soon</div>
-  <p class="lead">For Amazon sellers, from first products to established brands. SellHop connects your Amazon data once and runs sourcing, profit, restock, repricing, reimbursements, ungating, account health, listings and ads from one place. You approve everything before it goes out.</p>
+  <p class="lead">For Amazon sellers, from first products to 8-figure brands. Connect Amazon once, and SellHop's AI runs sourcing, profit, restock, repricing, reimbursements, ungating, account health, listings and ads from one place. Ask it in plain English, in SellHop or from inside Claude. You approve everything before it goes out.</p>
   <div class="ctas"><a class="btn" href="#plans">See plans and pricing</a><a class="btn ghost" href="https://app.getsellhop.com/app?demo=tour" target="_blank" rel="noopener">Try the sample store</a><a class="btn ghost" href="#calc">What Amazon owes you</a><a class="btn ghost" href="#how">How it works</a></div>
   <div class="fine">Never logs into Seller Central · You keep everything Amazon pays back · From $79 a month</div>
 
   <div class="mock" aria-hidden="true">
     <div class="side">
       <img src="https://app.getsellhop.com/demo/sellhop/logo_light.png" alt="">
-      <div class="on"><i></i>Overview</div><div><i></i>Sourcing</div><div><i></i>Inventory</div><div><i></i>Profit</div><div><i></i>Recovery</div><div><i></i>Ads</div><div><i></i>Listings</div>
+      <div class="on"><i></i>Dashboard</div><div><i></i>Source</div><div><i></i>Buy &amp; stock</div><div><i></i>Pricing</div><div><i></i>Money</div><div><i></i>Protect &amp; recover</div><div><i></i>Grow</div><div><i></i>Brands</div>
     </div>
     <div class="main">
       <div class="top"><h3>Store overview</h3><span>SAMPLE DATA</span></div>
       <div class="kpis">
-        <div class="kpi"><small>Net profit, 30 days</small><b class="up">$8,412</b></div>
-        <div class="kpi"><small>Restock this week</small><b>6</b></div>
-        <div class="kpi"><small>Owed by Amazon</small><b>$1,286</b></div>
-        <div class="kpi"><small>Ads ACoS</small><b>18%</b></div>
+        <div class="kpi"><small>Sales, 30 days</small><b>$171,420</b></div>
+        <div class="kpi"><small>Net profit, 30 days</small><b class="up">$34,860</b></div>
+        <div class="kpi"><small>Owed by Amazon</small><b>$3,940</b></div>
+        <div class="kpi"><small>Ads TACoS</small><b>7.4%</b></div>
       </div>
       <div class="chart"><small>Profit over time</small>
         <svg viewBox="0 0 600 120" width="100%" height="110" preserveAspectRatio="none"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F45125" stop-opacity=".22"/><stop offset="1" stop-color="#F45125" stop-opacity="0"/></linearGradient></defs><path d="M0 95 L60 88 L120 92 L180 70 L240 76 L300 58 L360 63 L420 44 L480 50 L540 30 L600 22 L600 120 L0 120Z" fill="url(#g)"/><path d="M0 95 L60 88 L120 92 L180 70 L240 76 L300 58 L360 63 L420 44 L480 50 L540 30 L600 22" fill="none" stroke="#AA3219" stroke-width="2.5"/></svg>
       </div>
       <div class="rows">
-        <div><span>Restock: reorder 48 units before Dec 22</span><em>Order</em></div>
-        <div><span>Recovery: 3 units lost in a warehouse, case text ready</span><em>File</em></div>
-        <div><span>Ungating: supplier invoice checked, packet built</span><em>Review</em></div>
+        <div><span>Restock: 14 products, 2,160 units, order by Dec 22 ($18,640)</span><em>Order</em></div>
+        <div><span>Recovery: 9 cases written for 38 lost and damaged units</span><em>File</em></div>
+        <div><span>Repricer: floors set from landed cost on 212 SKUs</span><em>Review</em></div>
+        <div><span>Ads: 41 bid changes against each product's break-even</span><em>Approve</em></div>
       </div>
     </div>
   </div>
@@ -280,23 +293,29 @@
 
 <section style="padding-bottom:40px"><div class="wrap">
   <div class="head">
-    <div class="eyebrow">Results on our own account</div>
-    <h2>Built and tested on a real Amazon business first</h2>
+    <div class="eyebrow">Results on our own store</div>
+    <h2>Built and run on a real Amazon business first</h2>
+    <p>Before anyone else sees a feature, it runs on our own store, against our own money.</p>
   </div>
   <div class="stats">
-    <div class="stat"><b>+$2,600</b><span>paid back on claims the audit found</span></div>
-    <div class="stat"><b>25</b><span>cases paid in a single week</span></div>
-    <div class="stat"><b>+$2,458</b><span>more through MYSC cost corrections</span></div>
+    <div class="stat"><b>$5,307</b><span>paid by Amazon on 97 cases from 1 October to 15 December. The nine months before: $5,552.</span></div>
+    <div class="stat"><b>To the cent</b><span>profit matched to Amazon's payouts: 102 of 102 deposits and 25 of 25 closed months</span></div>
+    <div class="stat"><b>+$2,458</b><span>more through MYSC cost corrections on units Amazon underpaid</span></div>
     <div class="stat"><b>$199</b><span>to get ungated in DEWALT, where the usual route costs $5,000+</span></div>
   </div>
-  <p class="disc">Results depend on your account's history and volume. No specific amount is promised.</p>
+  <p class="disc">Figures from our own Amazon store, December 2026. Results depend on your account's history and volume. No specific amount is promised.</p>
 </div></section>
 
 <section style="padding-top:56px"><div class="wrap">
   <div class="head">
-    <div class="eyebrow">Ask it like you'd ask a teammate</div>
-    <h2>Say what you need. SellHop does the work.</h2>
-    <p>Plain requests turn into finished work you review before anything happens.</p>
+    <div class="eyebrow">AI that does the work</div>
+    <h2>Ask in plain English. Come back to finished work.</h2>
+    <p>SellHop's AI reads your sales, fees, stock, ads and Amazon reports, then does the job: it writes the case, builds the order, sets the price floors, finds why sales dropped. You review it and decide what goes out.</p>
+  </div>
+  <div class="aicards">
+    <div class="aic"><div class="n">Inside Claude</div><h3>Ask SellHop from Claude</h3><p>Connect SellHop to Claude and ask about your store the way you'd ask a teammate. Answers come from your own numbers, not guesses.</p></div>
+    <div class="aic"><div class="n">On a schedule</div><h3>Work done before you log in</h3><p>Audits, restock checks, a daily briefing and case reply watching run on their own, so the list is ready in the morning.</p></div>
+    <div class="aic"><div class="n">You approve</div><h3>Nothing goes out on its own</h3><p>Prices, bids, orders and cases are shown first. You submit anything in Seller Central yourself.</p></div>
   </div>
   <div class="prompts">
     <div class="pc"><span class="tg">Operate</span><div class="ask">Turn on the repricer for my water bottle SKUs with a 20% ROI floor.</div><div class="ans">Floors worked out from your landed cost, shown for review, switched on after you approve.</div></div>
@@ -305,8 +324,11 @@
     <div class="pc"><span class="tg">Scale</span><div class="ask">Why did my 2-pack's sales drop last week?</div><div class="ans">Traffic, conversion and price broken out, with the cause named.</div></div>
     <div class="pc"><span class="tg">Operate</span><div class="ask">Mark my supplier order as received.</div><div class="ans">Tracking checked, units moved to prep, landed cost updated.</div></div>
     <div class="pc"><span class="tg">Operate</span><div class="ask">What do I need to reorder this week?</div><div class="ans">Restock list with order-by dates, quantities and cash needed.</div></div>
+    <div class="pc"><span class="tg">Operate</span><div class="ask">What was my real profit last month, after everything?</div><div class="ans">A P&amp;L that ties to Amazon's payouts, with fees, ads, cost of goods and write-offs by product.</div></div>
+    <div class="pc"><span class="tg">Scale</span><div class="ask">Which search terms are wasting ad spend?</div><div class="ans">Terms to cut and terms to raise, judged against each product's break-even, ready to approve.</div></div>
+    <div class="pc"><span class="tg">Scale</span><div class="ask">Make new gallery images and A+ for this listing.</div><div class="ans">Images and A+ modules built from your product photos and what shoppers search.</div></div>
   </div>
-  <p class="disc">Any of these can also run on a schedule, so the work is done before you log in.</p>
+  <p class="disc">Ask in SellHop or from inside Claude. Any of these can also run on a schedule.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -327,17 +349,20 @@
 <section class="dark" id="features"><div class="wrap">
   <div class="head">
     <div class="eyebrow">What SellHop does</div>
-    <h2>One connected workspace for the whole store</h2>
+    <h2>Every part of the store, in one place</h2>
     <p>Connect Amazon once. Every page works from the same sales, fees, stock and ad numbers, and AI does the sorting and the repetitive work.</p>
   </div>
-  <div class="grid3">
-    <div class="feat"><div class="n">01 · SOURCE</div><h3>Buy with the numbers in front of you</h3><p>Scan products, track storefronts and check restrictions and margins before you spend.</p></div>
-    <div class="feat"><div class="n">02 · OPERATE</div><h3>Know your real profit every day</h3><p>Profit by product after fees, ads and cost of goods, with restock dates and a repricer that protects margin.</p></div>
-    <div class="feat"><div class="n">03 · RECOVER</div><h3>Get back what Amazon owes</h3><p>Lost, damaged and short-shipped units found for you, with case text and proof ready to file.</p></div>
-    <div class="feat"><div class="n">04 · PROTECT</div><h3>Get ungated and stay healthy</h3><p>Supplier checks, ungating packets and account health help when Amazon sends a notice.</p></div>
-    <div class="feat"><div class="n">05 · GROW</div><h3>Run ads that pay for themselves</h3><p>Bids and search terms tuned against your break-even, product by product.</p></div>
-    <div class="feat"><div class="n">06 · SELL</div><h3>Listings that convert</h3><p>Keyword research, listing copy, gallery images and A+ content built from what shoppers search.</p></div>
+  <div class="areas">
+    <div class="area"><h3>Dashboard</h3><ul><li>Store overview</li><li>Daily briefing</li><li>Your to-do list</li><li>My Day</li></ul></div>
+    <div class="area"><h3>Source</h3><ul><li>Product scanner</li><li>ASIN lookup</li><li>Storefront tracking</li><li>Leads and opportunities</li><li>Bulk restriction checks</li><li>Ungating packets</li></ul></div>
+    <div class="area"><h3>Buy &amp; stock</h3><ul><li>Purchases and landed cost</li><li>Stock and restock dates</li><li>Shipments to Amazon</li><li>Suppliers and catalog</li><li>Hold or sell</li></ul></div>
+    <div class="area"><h3>Pricing</h3><ul><li>Repricer with cost floors</li><li>Action plans by listing</li><li>Command Center</li></ul></div>
+    <div class="area"><h3>Money</h3><ul><li>Profit by product, every day</li><li>Orders</li><li>Profit and loss</li><li>Cash, payouts and cash flow</li><li>Month close and goals</li><li>Cash back</li></ul></div>
+    <div class="area"><h3>Protect &amp; recover</h3><ul><li>Reimbursements and cases</li><li>MYSC cost recovery</li><li>Removals and returns</li><li>Account health</li><li>Supplier check</li></ul></div>
+    <div class="area"><h3>Grow</h3><ul><li>Ads and bid changes</li><li>Listings and A+</li><li>Creative Studio images</li><li>Keyword and market research</li><li>Review requests</li></ul></div>
+    <div class="area"><h3>Brands</h3><ul><li>Brand kit, website and logo</li><li>Pitch decks</li><li>Brand pipeline</li><li>Wholesale Finder</li></ul></div>
   </div>
+  <div style="margin-top:28px"><a class="btn" href="/features">See every feature</a> <a class="btn" style="background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4);margin-left:8px" href="https://app.getsellhop.com/app?demo=tour" target="_blank" rel="noopener">Open the sample store</a></div>
 </div></section>
 
 
@@ -416,6 +441,7 @@
     </div>
   </div>
   <p class="plannote">Cancel anytime from your account. Change plans whenever your business changes.</p>
+  <details style="margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px"><summary>Compare plans feature by feature</summary><div style="margin-top:16px;overflow-x:auto"><table class="cmp"><tr><th>Feature</th><th>Launch</th><th>Operate</th><th>Scale</th></tr><tr class="grp"><td colspan="4">Know your numbers</td></tr><tr><td>Profit dashboard</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>P&amp;L, cash flow and inventory value</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Source</td></tr><tr><td>Product scanner, unlimited profiles</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Storefront tracking</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Bulk restriction checks</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>SmartScout market research</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Run the store</td></tr><tr><td>Purchasing and restock planning</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Repricer</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Protect and recover</td></tr><tr><td>Ungating help and supplier check</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Account health help</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Reimbursement audits, keep 100%</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>MYSC cost corrections</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Grow</td></tr><tr><td>Brand website, logo and pitch kit</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Ads management</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Listings and A+ content</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Creative studio images</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Keyword research</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Brand defense</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr></table></div></details>
 </div></section>
 
 
