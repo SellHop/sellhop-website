@@ -176,6 +176,25 @@
 .sh .aic .n{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--ui);text-transform:uppercase}
 .sh .aic h3{font-size:20px;margin:8px 0 8px}
 .sh .aic p{color:var(--muted);font-size:15.5px}
+.sh .vs{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.sh .vs th,.sh .vs td{padding:13px 18px;border-top:1px solid #F1E8E2;text-align:left;font-size:15.5px}
+.sh .vs th{background:#FBF4EF;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.sh .vs td:not(:first-child),.sh .vs th:not(:first-child){text-align:center;width:190px}
+.sh .vs .y{color:var(--ui);font-weight:800}.sh .vs .n{color:#B7C4D8}.sh .vs .x{color:var(--muted);font-size:13.5px}
+.sh .vs tr.grp td{background:#FBF4EF;font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sh .rcards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sh .rc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.sh .rc h3{font-size:19px;margin:0 0 8px}.sh .rc p{color:var(--muted);font-size:15.5px;margin:0}
+.sh .dark .rc{background:rgba(255,255,255,.04);border-color:rgba(183,196,216,.16)}.sh .dark .rc h3{color:#fff}.sh .dark .rc p{color:#B7C4D8}
+.sh .who{display:grid;grid-template-columns:1fr 1.6fr;gap:16px}
+.sh .who>div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+.sh .who h3{font-size:20px;margin:0 0 12px}.sh .who ul{margin:0;padding-left:20px}.sh .who li{padding:4px 0;color:var(--ink);font-size:15.5px}
+.sh .who .us{background:var(--night);border-color:var(--night)}.sh .who .us h3{color:#fff}.sh .who .us li{color:#D9E1EE}
+.sh .outs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sh .out{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;color:var(--ink)}
+.sh .out:hover{border-color:var(--ui)}.sh .out b{display:block;font-size:17px;margin-bottom:4px}.sh .out span{color:var(--muted);font-size:14.5px}
+.sh .out em{display:block;font-style:normal;color:var(--ui);font-weight:600;font-size:14px;margin-top:10px}
+@media (max-width:860px){.sh .rcards,.sh .outs,.sh .who{grid-template-columns:1fr}.sh .vs td:not(:first-child),.sh .vs th:not(:first-child){width:auto}}
 .sh .never{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .sh .never div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-size:16px;font-weight:500}
 .sh .never div:before{content:"Never ";color:var(--ui);font-weight:700}
@@ -321,6 +340,31 @@
   <p class="disc">Figures from our own Amazon store, December 2026. Results depend on your account's history and volume. No specific amount is promised.</p>
 </div></section>
 
+<section style="padding-top:20px"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Why it costs more than a $69 tool</div>
+    <h2>A $69 tool gives you software. SellHop does the work.</h2>
+    <p>Bundled seller tools are good at scanning, repricing and tracking. SellHop does those too, then finds the money Amazon owes you, writes the cases, gets you ungated, answers Amazon's notices and runs your ads and listings.</p>
+  </div>
+  <table class="vs"><tr><th>What you get</th><th>Typical $69 tool bundle</th><th>SellHop</th></tr><tr class="grp"><td colspan="3">Both do</td></tr><tr><td>Product scanner and sourcing</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Profit and inventory tracking</td><td class="y">&#10003;</td><td class="y">&#10003; tied to Amazon's payouts</td></tr><tr><td>Repricer</td><td class="y">&#10003;</td><td class="y">&#10003; AI-guided</td></tr><tr><td>Review requests</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="3">Only SellHop does</td></tr><tr><td>Reimbursement audits, and you keep 100%</td><td class="x">Higher plan, or a service taking 15&ndash;25%</td><td class="y">&#10003;</td></tr><tr><td>Every case written for you, with the ledger proof attached</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Claims valued at your own cost, plus MYSC corrections</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Ungating: supplier check, invoice review, application packet</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Account health appeals and plans of action written for you</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Ads: bids and search terms set against each product's break-even</td><td class="x">Varies</td><td class="y">&#10003;</td></tr><tr><td>Listings, A+ content and gallery images</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Brand website, logo and pitch decks for brand-direct</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Ask in plain English from inside Claude</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Work that runs on a schedule and waits for your approval</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr></table>
+  <p class="disc">Based on the published plans of popular all-in-one seller tool bundles, December 2026. Features differ from tool to tool.</p>
+</div></section>
+<section class="dark" id="recovery"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Reimbursements, done differently</div>
+    <h2>Services find the easy claims and keep 20%. SellHop finds the rest, and you keep all of it.</h2>
+    <p>Recovery is where SellHop pays for itself. It reads up to 18 months of your Amazon reports, works out every unit Amazon lost, damaged, short-shipped or underpaid, and writes the case for each one.</p>
+  </div>
+  <div class="rcards">
+    <div class="rc"><h3>Valued at your cost, not Amazon's guess</h3><p>Every claim is priced from your own purchase records. A payment below what you paid is flagged and reopened, and MYSC corrections raise what Amazon pays on that product from then on.</p></div>
+    <div class="rc"><h3>Proof attached to every case</h3><p>The Inventory Ledger rows behind each claim come as a ready PDF, so Amazon can't answer with "we have no record".</p></div>
+    <div class="rc"><h3>The claims others skip</h3><p>Units relabeled defective after warehouse damage, units taken back off a receipt, removals that never arrived, refunds with no return, fee overcharges, and payments below your cost inside Amazon's 90-day window.</p></div>
+    <div class="rc"><h3>Nothing paid twice, nothing dropped</h3><p>The reference IDs Amazon pays on are saved on each case, so a paid unit is never filed again and one still owed is never lost.</p></div>
+    <div class="rc"><h3>Stops losses before they ship</h3><p>Flags automated removal orders that would send away units Amazon still owes you, so you can cancel them first.</p></div>
+    <div class="rc"><h3>Past the window? Still worth asking</h3><p>For Amazon-caused losses older than the filing window, the request text is written for you, so nothing is written off without trying.</p></div>
+  </div>
+  <div style="margin-top:28px"><a class="btn" href="https://app.getsellhop.com/demo/recovery/seven-figure.html" target="_blank" rel="noopener">See a seven-figure store's recovery dashboard</a></div>
+</div></section>
 <section style="padding-top:56px"><div class="wrap">
   <div class="head">
     <div class="eyebrow">AI that does the work</div>
@@ -346,6 +390,53 @@
   <p class="disc">Ask in SellHop or from inside Claude. Any of these can also run on a schedule.</p>
 </div></section>
 
+<section><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Hands off</div>
+    <h2>Connect Claude once. SellHop does the rest.</h2>
+    <p>With SellHop connected to Claude, the work runs end to end. You only do what Amazon requires a person to do.</p>
+  </div>
+  <div class="who">
+    <div><h3>What you do</h3><ul>
+      <li>Connect Amazon and Amazon Ads: two buttons, once</li>
+      <li>Add your costs once, or sync your purchase sheet</li>
+      <li>Once a month, download one Amazon report (MYSC). SellHop reminds you</li>
+      <li>Click submit in Seller Central. Amazon requires the seller to file</li>
+    </ul></div>
+    <div class="us"><h3>What SellHop does</h3><ul>
+      <li>Pulls your reports and keeps profit, stock and fees current</li>
+      <li>Runs the reimbursement audit, writes every case and tracks Amazon's replies until you're paid</li>
+      <li>Builds ungating packets, account health appeals and MYSC proof packets</li>
+      <li>Sets repricer floors from your landed cost and picks the strategy for each product</li>
+      <li>Tunes bids and search terms against each product's break-even</li>
+      <li>Writes listings and A+, and makes gallery images from your product photos</li>
+      <li>Builds the restock order, the P&amp;L and the month-end reports</li>
+    </ul></div>
+  </div>
+</div></section>
+<section style="padding-top:20px"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">AI-guided repricing</div>
+    <h2>Reacts in about a minute. Never sells below your floor.</h2>
+    <p>Not a rules box you have to babysit. SellHop works out the floor from your real cost, then the AI picks the strategy for each product and explains every move.</p>
+  </div>
+  <div class="rcards">
+    <div class="rc"><h3>Fast</h3><p>With fast reactions on, it responds within a minute or two of a competitor's offer change, and checks every listing it manages every 15 minutes.</p></div>
+    <div class="rc"><h3>Floors from your real cost</h3><p>The floor is the highest of your minimum ROI, minimum profit and minimum price, from the landed cost of the units you actually hold.</p></div>
+    <div class="rc"><h3>A strategy for every situation</h3><p>Compete for the Buy Box above your floor, recoup cash, sell through now, liquidate aged stock without going below break-even, or build your own.</p></div>
+    <div class="rc"><h3>The AI picks the strategy</h3><p>Command Center moves each product between your strategies inside your floors. Action plans read each listing for price wars, repricing bots and rivals about to sell out.</p></div>
+    <div class="rc"><h3>Guardrails built in</h3><p>Each change is capped at 15% and spaced at least 5 minutes apart. Every change is logged with its reason and can be undone in one click.</p></div>
+    <div class="rc"><h3>You stay in control</h3><p>It stays off until you switch it on. Pick which products it manages, apply a strategy to many at once, or set a price by hand.</p></div>
+  </div>
+</div></section>
+<section style="padding-top:20px"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">See the actual output</div>
+    <h2>Not screenshots of a dashboard. The finished work.</h2>
+    <p>Real runs on sample stores and public listings. Open any of them.</p>
+  </div>
+  <div class="outs"><a class="out" href="https://app.getsellhop.com/demo/ungating/index.html" target="_blank" rel="noopener"><b>Ungating packet</b><span>Supplier checked, invoice reviewed and the cheapest qualifying path for DEWALT.</span><em>Open it &rarr;</em></a><a class="out" href="https://app.getsellhop.com/demo/mysc/sample-proof-packet.pdf" target="_blank" rel="noopener"><b>MYSC proof packet</b><span>The cost proof Amazon asks for, built from an invoice. PDF.</span><em>Open it &rarr;</em></a><a class="out" href="https://app.getsellhop.com/demo/account-health/sample-appeal-packet.pdf" target="_blank" rel="noopener"><b>Account health appeal</b><span>A ten-page appeal with exhibits, ready to submit. PDF.</span><em>Open it &rarr;</em></a><a class="out" href="https://app.getsellhop.com/demo/recovery/seven-figure.html" target="_blank" rel="noopener"><b>Recovery dashboard</b><span>A seven-figure store: what's owed, filed, paid and still open.</span><em>Open it &rarr;</em></a><a class="out" href="https://app.getsellhop.com/demo/listing-revival/andis/index.html" target="_blank" rel="noopener"><b>Listing revival</b><span>Title, bullets, A+, images and video built for a real listing.</span><em>Open it &rarr;</em></a><a class="out" href="https://app.getsellhop.com/demo/before-after/index.html" target="_blank" rel="noopener"><b>Before and after</b><span>A listing and an ads account, before SellHop and after.</span><em>Open it &rarr;</em></a><a class="out" href="https://app.getsellhop.com/demo/decks/partner-pitch.html" target="_blank" rel="noopener"><b>Brand partner proposal</b><span>The deck you send a brand to win the account.</span><em>Open it &rarr;</em></a><a class="out" href="https://app.getsellhop.com/demo/supplier-check/index.html" target="_blank" rel="noopener"><b>Supplier check</b><span>Three real checks of distributors before money is sent.</span><em>Open it &rarr;</em></a><a class="out" href="https://app.getsellhop.com/demo/brand-site/index.html" target="_blank" rel="noopener"><b>Brand-direct website</b><span>A distributor website built from a short brief.</span><em>Open it &rarr;</em></a></div>
+</div></section>
 <section><div class="wrap">
   <div class="head">
     <div class="eyebrow">Sound familiar?</div>
@@ -445,7 +536,7 @@
     <div class="plan pop"><span class="badge">MOST POPULAR</span>
       <h3>Operate</h3><p class="who">For sellers running a store that needs managing.</p>
       <div class="price">$149<small> / month</small></div><div class="yr">or $1,490 a year</div>
-      <ul><li class="all">Everything in Launch</li><li>Purchasing and restock planning</li><li>Repricer</li><li>P&amp;L, cash flow and inventory reports</li><li>Reimbursement audits and MYSC</li><li>SmartScout research</li></ul>
+      <ul><li class="all">Everything in Launch</li><li>Purchasing and restock planning</li><li>AI-guided repricer</li><li>P&amp;L, cash flow and inventory reports</li><li>Reimbursement audits and MYSC</li><li>SmartScout research (with your SmartScout Business plan)</li></ul>
       <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
     </div>
     <div class="plan">
@@ -455,8 +546,8 @@
       <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
     </div>
   </div>
-  <p class="plannote">Cancel anytime from your account. Change plans whenever your business changes.</p>
-  <details style="margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px"><summary>Compare plans feature by feature</summary><div style="margin-top:16px;overflow-x:auto"><table class="cmp"><tr><th>Feature</th><th>Launch</th><th>Operate</th><th>Scale</th></tr><tr class="grp"><td colspan="4">Know your numbers</td></tr><tr><td>Profit dashboard</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>P&amp;L, cash flow and inventory value</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Source</td></tr><tr><td>Product scanner, unlimited profiles</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Storefront tracking</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Bulk restriction checks</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>SmartScout market research</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Run the store</td></tr><tr><td>Purchasing and restock planning</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Repricer</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Protect and recover</td></tr><tr><td>Ungating help and supplier check</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Account health help</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Reimbursement audits, keep 100%</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>MYSC cost corrections</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Grow</td></tr><tr><td>Brand website, logo and pitch kit</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Ads management</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Listings and A+ content</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Creative studio images</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Keyword research</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Brand defense</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr></table></div></details>
+  <p class="plannote">Cancel anytime from your account. Change plans whenever your business changes. SmartScout features use your own SmartScout Business plan, billed by SmartScout.</p>
+  <details style="margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px"><summary>Compare plans feature by feature</summary><div style="margin-top:16px;overflow-x:auto"><table class="cmp"><tr><th>Feature</th><th>Launch</th><th>Operate</th><th>Scale</th></tr><tr class="grp"><td colspan="4">Know your numbers</td></tr><tr><td>Profit dashboard</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>P&amp;L, cash flow and inventory value</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Source</td></tr><tr><td>Product scanner, unlimited profiles</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Storefront tracking</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Bulk restriction checks</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>SmartScout market research (needs your SmartScout Business plan)</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Run the store</td></tr><tr><td>Purchasing and restock planning</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>AI-guided repricer</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Protect and recover</td></tr><tr><td>Ungating help and supplier check</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Account health help</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Reimbursement audits: every case written with ledger proof, you keep 100%</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>MYSC cost corrections</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Grow</td></tr><tr><td>Brand website, logo and pitch kit</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Ads management</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Listings and A+ content</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Creative studio images</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Keyword research</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Brand defense (who bids on your brand needs SmartScout Ad Spy)</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Every plan</td></tr><tr><td>Ask SellHop in plain English from inside Claude</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Work that runs on a schedule and waits for your approval</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Team seats for your VA</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr></table></div></details>
 </div></section>
 
 
