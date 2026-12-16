@@ -47,7 +47,7 @@ top = head + ('<header class="phead"><div class="wrap"><div class="eyebrow">Open
               '</div></header></div>')
 (OUT / "notify_top.rawhtml.html").write_text(top)
 (OUT / "notify_bottom.rawhtml.html").write_text(re.search(r"(?s)<style>.*", s[:s.index('<nav')]).group(0) if False else
-    (s[:s.index('<nav')] + '<div class="sh">' + foot))
+    (s[:s.index('<nav')] + foot))
 thanks = head + ('<header class="phead"><div class="wrap"><div class="eyebrow">You\'re on the list</div>'
                  '<h1>Thanks, <span>we\'ll be in touch</span></h1>'
                  '<p>We\'ll email you the day SellHop opens. In the meantime, click through the sample store: '
