@@ -265,27 +265,38 @@
   <p>How SellHop handles your Amazon data, in plain words.</p>
 </div></header>
 <section style="padding-top:10px"><div class="wrap prose">
-  <h2>How we connect to Amazon</h2>
-  <p>You connect through Amazon's own authorization page. We never see your Seller Central password, and we never log into Seller Central. You can remove our access at any time in Seller Central under Manage your apps.</p>
+<p class="note"><b>Draft:</b> pending legal review.</p>
+  <p>SellHop is run by two companies, each for its own part. <strong>Quickmitts LLC</strong> is the registered Amazon SP-API developer: it holds the connection to your Amazon seller account and runs the operations features (product scanner, storefront tracking, purchasing, restock and repricer). <strong>Miller Market LLC</strong> runs billing, the Amazon Ads connection and the SellHop app (account, recovery, profit, ads and listings features). This page says which company each point applies to.</p>
+  <h2>How you connect Amazon</h2>
+  <ul>
+    <li>You connect through Amazon's own authorization pages: Amazon's Selling Partner API (Quickmitts LLC) and, if you use the ads features, Amazon Ads (Miller Market LLC). We never see your Seller Central password and never sign in to Seller Central.</li>
+    <li>You can remove our access at any time: in Seller Central under Manage your apps, and in your Amazon Ads account settings.</li>
+    <li>SellHop does not submit cases, appeals or documents to Amazon for you. It prepares them, and you submit them yourself.</li>
+  </ul>
   <h2>What we read</h2>
   <ul>
-    <li>Only the reports the features need: inventory, the inventory ledger, reimbursements, removals, returns, fees, settlements and ad reports.</li>
-    <li>Never buyer personal information. Report types that carry names, addresses or phone numbers are blocked in our code.</li>
+    <li>Seller reports the features need, such as inventory, the inventory ledger, reimbursements, removals, returns, fees, settlements and ad reports.</li>
+    <li>We do not request Amazon's restricted roles or reports that carry buyer names, addresses or phone numbers.</li>
+    <li>Miller Market LLC's systems do not call Amazon's Selling Partner API today. A feed of seller reports from Quickmitts LLC to Miller Market LLC is planned and switched off; before it is turned on, this page and the privacy policy will list the reports shared, who receives them and why.</li>
   </ul>
-  <h2>How it's protected</h2>
+  <h2>How it's protected (Miller Market LLC systems)</h2>
   <ul>
-    <li>Your Amazon access tokens are encrypted with AES-256 and deleted the moment you disconnect.</li>
-    <li>Files you save to your account are stored encrypted and visible only to you and your team seats.</li>
-    <li>Your Amazon account ID is stored only as a salted hash.</li>
-    <li>Every connection and admin action is written to a security log, kept for a year, that cannot hold personal data.</li>
-    <li>Production access is limited to the founder. Anyone given access in future signs a confidentiality agreement first.</li>
+    <li>Amazon Ads refresh tokens are encrypted with AES-256 and tied to your account, so a copied token can't be used on another account. Short-lived access tokens are requested from Amazon when needed and are not stored. Disconnecting deletes the refresh token at once.</li>
+    <li>Your Amazon seller ID is stored only as a salted hash. The Amazon Ads profile number needed to call the Ads API is stored with your account data and deleted with it.</li>
+    <li>Files you save to your account are visible only to you and your team seats.</li>
+    <li>Connections, token use and admin actions are written to a security log kept for 365 days. Member and seller identifiers in it are salted hashes.</li>
   </ul>
-  <h2>How long we keep it</h2>
+  <h2>How long we keep it (Miller Market LLC systems)</h2>
   <ul>
-    <li>Your Amazon report data: while your account is active, and no more than 18 months of history.</li>
-    <li>Reports you upload by hand: at most 24 hours.</li>
-    <li>After you cancel or disconnect: everything is deleted automatically within 30 days, and backups clear within 5 days after that.</li>
+    <li><strong>Reports you upload by hand</strong> for an audit: deleted within 24 hours of the last file. The audit results from them: 7 days. Neither is in our backups.</li>
+    <li><strong>If you disconnect Amazon Ads:</strong> the refresh token is deleted at once and the hour-by-hour ad feed is switched off. The Amazon data we cached from that connection is deleted by a daily job within 30 days. Hour-by-hour ad totals (kept up to 120 days) stay with your account until your plan's data is deleted.</li>
+    <li><strong>If your SellHop plan ends:</strong> your files, saved work and account data stay available to download for 30 days after we record the end of your plan, then are deleted. You can ask us to delete them sooner.</li>
+    <li><strong>Backups:</strong> our hosting keeps snapshots of the server for up to 5 days. We also keep encrypted nightly backups: daily copies are deleted after 30 days and monthly copies after 12 months. Data you deleted can remain in those backups until they expire.</li>
   </ul>
+  <h2>Quickmitts LLC systems</h2>
+  <p>[TO VERIFY, Quickmitts LLC: how SP-API refresh and access tokens are stored, how the seller ID is stored, which report types are blocked, who has production access, and the retention and backup timelines for SP-API data. Not to be published until verified.]</p>
+  <h2>Who can access production</h2>
+  <p>[TO VERIFY: the named people with production access to each company's systems, and the confidentiality and access-review steps that apply to them.]</p>
   <h2>If something goes wrong</h2>
   <p>We keep a written incident plan. If your data could be affected, we contain it within the hour, tell Amazon within 24 hours and tell you within 72 hours, with what happened and what to do.</p>
   <h2>Questions or a security report</h2>
