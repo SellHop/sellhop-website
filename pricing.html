@@ -24,10 +24,10 @@
 .sh .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
 .sh .btn.ghost:hover{background:#fff}
 /* nav */
-.sh nav{position:sticky;top:0;z-index:20;background:rgba(255,247,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.sh nav{position:sticky;top:0;z-index:20;background:rgba(240,253,250,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .sh nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .sh nav img{height:30px;display:block}
-.sh nav .links{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500;color:var(--muted)}
+.sh nav .links{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500;color:var(--muted);white-space:nowrap}
 .sh nav .links a:hover{color:var(--ink)}
 .sh nav .btn{padding:10px 18px;font-size:14px}
 /* hero */
@@ -130,7 +130,7 @@
 .sh footer{background:var(--night);color:#8D9BB3;border-top:1px solid rgba(183,196,216,.14);padding:30px 0;font-size:14px}
 .sh footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
 .sh footer img{height:24px}
-.sh footer .fl{display:flex;gap:22px}
+.sh footer .fl{display:flex;flex-wrap:wrap;gap:10px 22px}
 .sh footer a:hover{color:#fff}
 /* stats */
 .sh .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -173,6 +173,7 @@
   .sh .prompts,.sh .steps,.sh .never,.sh .calc{grid-template-columns:1fr}
   .sh .stat b{font-size:30px}
   .sh nav .links a.hide{display:none}
+  .sh nav .links{gap:14px}
   .sh .mock{grid-template-columns:1fr}
   .sh .mock .side{display:none}
   .sh .mock .kpis{grid-template-columns:repeat(2,1fr)}
@@ -243,6 +244,8 @@
   .sh .fgrid,.sh .cards3{grid-template-columns:1fr}
   .sh .cmp td:not(:first-child),.sh .cmp th:not(:first-child){width:auto}
 }
+@media (max-width:420px){.sh th,.sh td{padding:10px 8px}.sh th{letter-spacing:.04em}}
+@media (max-width:380px){.sh nav img{height:24px}.sh nav .btn{padding:8px 12px;font-size:13px}.sh nav .links{gap:10px;font-size:14px}}
 </style>
 </head>
 <body style="margin:0">
