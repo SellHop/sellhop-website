@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SellHop features</title>
 <meta name="description" content="Profit, sourcing, restock, repricing, reimbursements, ungating, ads and listings in one app.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SellHop">
+<meta property="og:title" content="SellHop features">
+<meta property="og:description" content="Profit, sourcing, restock, repricing, reimbursements, ungating, ads and listings in one app.">
+<meta property="og:url" content="https://getsellhop.com/features">
+<meta property="og:image" content="https://getsellhop.com/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icon16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icon32.png">
 <link rel="apple-touch-icon" href="assets/icon128.png">
@@ -24,10 +33,10 @@
 .sh .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
 .sh .btn.ghost:hover{background:#fff}
 /* nav */
-.sh nav{position:sticky;top:0;z-index:20;background:rgba(255,247,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.sh nav{position:sticky;top:0;z-index:20;background:rgba(240,253,250,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .sh nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .sh nav img{height:30px;display:block}
-.sh nav .links{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500;color:var(--muted)}
+.sh nav .links{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500;color:var(--muted);white-space:nowrap}
 .sh nav .links a:hover{color:var(--ink)}
 .sh nav .btn{padding:10px 18px;font-size:14px}
 /* hero */
@@ -130,7 +139,7 @@
 .sh footer{background:var(--night);color:#8D9BB3;border-top:1px solid rgba(183,196,216,.14);padding:30px 0;font-size:14px}
 .sh footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
 .sh footer img{height:24px}
-.sh footer .fl{display:flex;gap:22px}
+.sh footer .fl{display:flex;flex-wrap:wrap;gap:10px 22px}
 .sh footer a:hover{color:#fff}
 /* stats */
 .sh .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -173,6 +182,7 @@
   .sh .prompts,.sh .steps,.sh .never,.sh .calc{grid-template-columns:1fr}
   .sh .stat b{font-size:30px}
   .sh nav .links a.hide{display:none}
+  .sh nav .links{gap:14px}
   .sh .mock{grid-template-columns:1fr}
   .sh .mock .side{display:none}
   .sh .mock .kpis{grid-template-columns:repeat(2,1fr)}
@@ -243,6 +253,7 @@
   .sh .fgrid,.sh .cards3{grid-template-columns:1fr}
   .sh .cmp td:not(:first-child),.sh .cmp th:not(:first-child){width:auto}
 }
+@media (max-width:380px){.sh nav img{height:24px}.sh nav .btn{padding:8px 12px;font-size:13px}.sh nav .links{gap:10px;font-size:14px}}
 </style>
 </head>
 <body style="margin:0">
@@ -265,7 +276,7 @@
   <p>Each plan includes everything in the one before it. Start where you are and move up when the business does.</p>
 </div></header>
 <section style="padding-top:10px"><div class="wrap">
-<div class="tier"><div class="side"><span class="tag">Plan 1</span><h2>Launch</h2><p>For sellers getting their first products live.</p><div class="p">$79 a month</div></div><div class="fgrid"><div class="fc"><h3>Profit dashboard</h3><p>Sales, Amazon fees, ad spend and cost of goods by product and by day, so you know your real profit.</p></div><div class="fc"><h3>Product scanner</h3><p>Check profit, restrictions and sales rank before you buy, with unlimited sourcing profiles.</p></div><div class="fc"><h3>Storefront tracking</h3><p>Follow other sellers' storefronts and see what they add.</p></div><div class="fc"><h3>Ungating help</h3><p>Supplier check, invoice review and an application packet you submit yourself.</p></div><div class="fc"><h3>Account health</h3><p>Plain-language help with complaints, notices and appeals, with the documents to send.</p></div><div class="fc"><h3>Brand kit</h3><p>A brand website, logo and pitch kit when you're ready to work with brands directly.</p></div></div></div><div class="tier"><div class="side"><span class="tag">Plan 2</span><h2>Operate</h2><p>For sellers running a store that needs managing.</p><div class="p">$149 a month</div></div><div class="fgrid"><div class="fc"><h3>Purchasing and restock</h3><p>Log purchase orders, track what's at prep and get order-by dates before you run out.</p></div><div class="fc"><h3>Repricer</h3><p>Price floors worked out from your landed cost, so the repricer never sells at a loss.</p></div><div class="fc"><h3>P&L and cash flow</h3><p>Monthly profit and loss, cash flow and inventory value, ready for your bookkeeper.</p></div><div class="fc"><h3>Reimbursement audits</h3><p>Lost, damaged and short-shipped units found for you, with case text and ledger proof. You keep 100%.</p></div><div class="fc"><h3>MYSC cost corrections</h3><p>Check what Amazon values your lost units at, and get underpaid claims raised.</p></div><div class="fc"><h3>Market research</h3><p>SmartScout data on brands, categories and sellers, built into your sourcing.</p></div></div></div><div class="tier"><div class="side"><span class="tag">Plan 3</span><h2>Scale</h2><p>For sellers growing brands and ad spend.</p><div class="p">$199 a month</div></div><div class="fgrid"><div class="fc"><h3>Ads management</h3><p>Bids and search terms tuned against each product's break-even, with every change shown first.</p></div><div class="fc"><h3>Listings and A+</h3><p>Titles, bullets and A+ content built from what shoppers actually search.</p></div><div class="fc"><h3>Creative studio</h3><p>Gallery images and A+ designs made from your product photos.</p></div><div class="fc"><h3>Keyword research</h3><p>Search volume, competitors and where you rank, product by product.</p></div><div class="fc"><h3>Brand defense</h3><p>See who bids on your brand and protect your listing page.</p></div><div class="fc"><h3>Sales drop answers</h3><p>Ask why a product slowed down and get traffic, conversion and price broken out.</p></div></div></div>
+<div class="tier"><div class="side"><span class="tag">Plan 1</span><h2>Launch</h2><p>For sellers getting their first products live.</p><div class="p">$79 a month</div></div><div class="fgrid"><div class="fc"><h3>Profit dashboard</h3><p>Sales, Amazon fees, ad spend and cost of goods by product and by day, so you know your real profit.</p></div><div class="fc"><h3>Monthly P&amp;L</h3><p>Profit and loss by month, ready for your bookkeeper.</p></div><div class="fc"><h3>Product scanner</h3><p>Check profit, restrictions and sales rank before you buy, with unlimited sourcing profiles.</p></div><div class="fc"><h3>Storefront tracking</h3><p>Follow other sellers' storefronts and see what they add.</p></div><div class="fc"><h3>Ungating help</h3><p>Supplier check, invoice review and an application packet you submit yourself.</p></div><div class="fc"><h3>Account health</h3><p>Plain-language help with complaints, notices and appeals, with the documents to send.</p></div><div class="fc"><h3>Brand kit</h3><p>A brand website, logo and pitch kit when you're ready to work with brands directly.</p></div></div></div><div class="tier"><div class="side"><span class="tag">Plan 2</span><h2>Operate</h2><p>For sellers running a store that needs managing.</p><div class="p">$149 a month</div></div><div class="fgrid"><div class="fc"><h3>Purchasing and restock</h3><p>Log purchase orders, track what's at prep and get order-by dates before you run out.</p></div><div class="fc"><h3>Repricer</h3><p>Price floors worked out from your landed cost, so the repricer never sells at a loss.</p></div><div class="fc"><h3>Cash flow and inventory value</h3><p>Cash flow by week and your inventory value, ready for your bookkeeper.</p></div><div class="fc"><h3>Reimbursement audits</h3><p>Lost, damaged and short-shipped units found for you, with case text and ledger proof. You keep 100%.</p></div><div class="fc"><h3>MYSC cost corrections</h3><p>Check what Amazon values your lost units at, and get underpaid claims raised.</p></div><div class="fc"><h3>Market research</h3><p>SmartScout data on brands, categories and sellers, built into your sourcing.</p></div></div></div><div class="tier"><div class="side"><span class="tag">Plan 3</span><h2>Scale</h2><p>For sellers growing brands and ad spend.</p><div class="p">$199 a month</div></div><div class="fgrid"><div class="fc"><h3>Ads management</h3><p>Bids and search terms tuned against each product's break-even, with every change shown first.</p></div><div class="fc"><h3>Listings and A+</h3><p>Titles, bullets and A+ content built from what shoppers actually search.</p></div><div class="fc"><h3>Creative studio</h3><p>Gallery images and A+ designs made from your product photos.</p></div><div class="fc"><h3>Keyword research</h3><p>Search volume, competitors and where you rank, product by product.</p></div><div class="fc"><h3>Brand defense</h3><p>See who bids on your brand and protect your listing page.</p></div><div class="fc"><h3>Sales drop answers</h3><p>Ask why a product slowed down and get traffic, conversion and price broken out.</p></div></div></div>
 </div></section>
 <section class="dark"><div class="wrap">
   <div class="head"><div class="eyebrow">Every plan</div><h2>Included no matter which plan you pick</h2></div>
@@ -278,7 +289,7 @@
 <section style="text-align:center;padding:70px 0"><div class="wrap"><a class="btn" href="pricing">See plans and pricing</a></div></section>
 <footer><div class="wrap">
   <img src="assets/logo_dark.png" alt="SellHop">
-  <div class="fl"><a href="features">Features</a><a href="pricing">Pricing</a><a href="support">Support</a><a href="security">Security</a><a href="privacy">Privacy</a><a href="terms">Terms</a></div>
+  <div class="fl"><a href="features">Features</a><a href="pricing">Pricing</a><a href="support">Support</a><a href="security">Security</a><a href="privacy">Privacy</a><a href="terms">Terms</a><a href="https://app.getsellhop.com/partners">Partners</a></div>
   <div>© 2026 SellHop · Quickmitts LLC is the registered Amazon SP-API developer for SellHop. Billing and Amazon Ads services are handled by Miller Market LLC. · <a href="mailto:team@getsellhop.com">team@getsellhop.com</a> · Not affiliated with Amazon</div>
 </div></footer>
 </div>

@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SellHop support</title>
 <meta name="description" content="Get help with SellHop: setup, billing and your data.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SellHop">
+<meta property="og:title" content="SellHop support">
+<meta property="og:description" content="Get help with SellHop: setup, billing and your data.">
+<meta property="og:url" content="https://getsellhop.com/support">
+<meta property="og:image" content="https://getsellhop.com/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icon16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icon32.png">
 <link rel="apple-touch-icon" href="assets/icon128.png">
@@ -24,10 +33,10 @@
 .sh .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
 .sh .btn.ghost:hover{background:#fff}
 /* nav */
-.sh nav{position:sticky;top:0;z-index:20;background:rgba(255,247,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.sh nav{position:sticky;top:0;z-index:20;background:rgba(240,253,250,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .sh nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .sh nav img{height:30px;display:block}
-.sh nav .links{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500;color:var(--muted)}
+.sh nav .links{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500;color:var(--muted);white-space:nowrap}
 .sh nav .links a:hover{color:var(--ink)}
 .sh nav .btn{padding:10px 18px;font-size:14px}
 /* hero */
@@ -130,7 +139,7 @@
 .sh footer{background:var(--night);color:#8D9BB3;border-top:1px solid rgba(183,196,216,.14);padding:30px 0;font-size:14px}
 .sh footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
 .sh footer img{height:24px}
-.sh footer .fl{display:flex;gap:22px}
+.sh footer .fl{display:flex;flex-wrap:wrap;gap:10px 22px}
 .sh footer a:hover{color:#fff}
 /* stats */
 .sh .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -173,6 +182,7 @@
   .sh .prompts,.sh .steps,.sh .never,.sh .calc{grid-template-columns:1fr}
   .sh .stat b{font-size:30px}
   .sh nav .links a.hide{display:none}
+  .sh nav .links{gap:14px}
   .sh .mock{grid-template-columns:1fr}
   .sh .mock .side{display:none}
   .sh .mock .kpis{grid-template-columns:repeat(2,1fr)}
@@ -243,6 +253,7 @@
   .sh .fgrid,.sh .cards3{grid-template-columns:1fr}
   .sh .cmp td:not(:first-child),.sh .cmp th:not(:first-child){width:auto}
 }
+@media (max-width:380px){.sh nav img{height:24px}.sh nav .btn{padding:8px 12px;font-size:13px}.sh nav .links{gap:10px;font-size:14px}}
 </style>
 </head>
 <body style="margin:0">
@@ -284,7 +295,7 @@
 
 <footer><div class="wrap">
   <img src="assets/logo_dark.png" alt="SellHop">
-  <div class="fl"><a href="features">Features</a><a href="pricing">Pricing</a><a href="support">Support</a><a href="security">Security</a><a href="privacy">Privacy</a><a href="terms">Terms</a></div>
+  <div class="fl"><a href="features">Features</a><a href="pricing">Pricing</a><a href="support">Support</a><a href="security">Security</a><a href="privacy">Privacy</a><a href="terms">Terms</a><a href="https://app.getsellhop.com/partners">Partners</a></div>
   <div>© 2026 SellHop · Quickmitts LLC is the registered Amazon SP-API developer for SellHop. Billing and Amazon Ads services are handled by Miller Market LLC. · <a href="mailto:team@getsellhop.com">team@getsellhop.com</a> · Not affiliated with Amazon</div>
 </div></footer>
 </div>
