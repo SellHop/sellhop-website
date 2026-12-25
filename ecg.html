@@ -2,10 +2,19 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="canonical" href="https://www.getsellhop.com/ecg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SellHop, recommended by ECG</title>
-<meta name="description" content="Three plans from $79 a month. Each includes everything in the one before it.">
+<link rel="canonical" href="https://getsellhop.com/ecg">
+<meta name="description" content="One app to run your Amazon business. ECG members get $79 off their first payment.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SellHop">
+<meta property="og:title" content="SellHop, recommended by ECG">
+<meta property="og:description" content="One app to run your Amazon business. ECG members get $79 off their first payment.">
+<meta property="og:url" content="https://getsellhop.com/ecg">
+<meta property="og:image" content="https://getsellhop.com/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icon16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icon32.png">
 <link rel="apple-touch-icon" href="assets/icon128.png">
@@ -25,10 +34,10 @@
 .sh .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
 .sh .btn.ghost:hover{background:#fff}
 /* nav */
-.sh nav{position:sticky;top:0;z-index:20;background:rgba(255,247,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.sh nav{position:sticky;top:0;z-index:20;background:rgba(240,253,250,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .sh nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .sh nav img{height:30px;display:block}
-.sh nav .links{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500;color:var(--muted)}
+.sh nav .links{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500;color:var(--muted);white-space:nowrap}
 .sh nav .links a:hover{color:var(--ink)}
 .sh nav .btn{padding:10px 18px;font-size:14px}
 /* hero */
@@ -131,7 +140,7 @@
 .sh footer{background:var(--night);color:#8D9BB3;border-top:1px solid rgba(183,196,216,.14);padding:30px 0;font-size:14px}
 .sh footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
 .sh footer img{height:24px}
-.sh footer .fl{display:flex;gap:22px}
+.sh footer .fl{display:flex;flex-wrap:wrap;gap:10px 22px}
 .sh footer a:hover{color:#fff}
 /* stats */
 .sh .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -174,6 +183,7 @@
   .sh .prompts,.sh .steps,.sh .never,.sh .calc{grid-template-columns:1fr}
   .sh .stat b{font-size:30px}
   .sh nav .links a.hide{display:none}
+  .sh nav .links{gap:14px}
   .sh .mock{grid-template-columns:1fr}
   .sh .mock .side{display:none}
   .sh .mock .kpis{grid-template-columns:repeat(2,1fr)}
@@ -244,8 +254,10 @@
   .sh .fgrid,.sh .cards3{grid-template-columns:1fr}
   .sh .cmp td:not(:first-child),.sh .cmp th:not(:first-child){width:auto}
 }
-.ecgbox{max-width:620px;margin:22px auto 8px;padding:18px 20px;border:1px solid rgba(12,35,72,.14);border-radius:14px;background:#fff;text-align:left;line-height:1.55}
-.ecgbox div{margin:12px 0 8px}.ecgbox small{color:#465770}
+@media (max-width:420px){.sh th,.sh td{padding:10px 8px}.sh th{letter-spacing:.04em}}
+@media (max-width:380px){.sh nav img{height:24px}.sh nav .btn{padding:8px 12px;font-size:13px}.sh nav .links{gap:10px;font-size:14px}}
+.ecgbox{max-width:620px;margin:22px auto 26px;padding:18px 20px;border:1px solid rgba(12,35,72,.14);border-radius:14px;background:#fff;text-align:left;line-height:1.55}
+.ecgbox small a{text-decoration:underline;color:inherit}.ecgbox div{margin:12px 0 8px}.ecgbox small{color:#465770}
 </style>
 </head>
 <body style="margin:0">
@@ -269,8 +281,9 @@
   <div class="ecgbox">
     <b>ECG member?</b> Confirm with the Discord account you use in the ECG server. It takes a few seconds, and your membership comes with you when you sign up: extra member perks and <b>$79 off your first payment</b>.
     <div><a class="btn" href="https://app.getsellhop.com/join/ecg/discord">Confirm with Discord</a></div>
-    <small>We only check that you have the ECG member role. Not on Discord? <a href="https://app.getsellhop.com/join/ecg">Use a member code</a>.</small>
-  </div>
+    <small>We only check that you have the ECG member role. Not on Discord? <a href="https://app.getsellhop.com/join/ecg">Use a member code</a>. One credit per member, for a new SellHop account. If you just joined ECG, sign up within 30 days.</small>
+</div>
+<p>Each plan includes everything in the one before it. Opening soon; plans can't be bought yet.</p>
   <div class="toggle" id="bill"><button class="on" data-b="m">Monthly</button><button data-b="y">Yearly: 2 months free</button></div>
 </div></header>
 <section style="padding-top:30px"><div class="wrap">
@@ -278,13 +291,13 @@
     <div class="plan">
       <h3>Launch</h3><p class="who">For sellers getting their first products live.</p>
       <div class="price">$79<small> / month</small></div><div class="yr">or $790 a year</div>
-      <ul><li>Profit dashboard</li><li>Product scanner and storefront tracking</li><li>Ungating help and supplier check</li><li>Account health</li><li>Brand website, logo and pitch kit</li></ul>
+      <ul><li>Profit dashboard and P&amp;L</li><li>Product scanner and storefront tracking</li><li>Ungating help and supplier check</li><li>Account health</li><li>Brand website, logo and pitch kit</li></ul>
       <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
     </div>
     <div class="plan pop"><span class="badge">MOST POPULAR</span>
       <h3>Operate</h3><p class="who">For sellers running a store that needs managing.</p>
       <div class="price">$149<small> / month</small></div><div class="yr">or $1,490 a year</div>
-      <ul><li class="all">Everything in Launch</li><li>Purchasing and restock planning</li><li>Repricer</li><li>P&amp;L, cash flow and inventory reports</li><li>Reimbursement audits and MYSC</li><li>SmartScout research</li></ul>
+      <ul><li class="all">Everything in Launch</li><li>Purchasing and restock planning</li><li>Repricer</li><li>Cash flow and inventory reports</li><li>Reimbursement audits and MYSC</li><li>SmartScout research</li></ul>
       <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
     </div>
     <div class="plan">
@@ -297,7 +310,7 @@
   <p class="plannote">Prices in US dollars. Change plans or cancel from your account at any time.</p></div></section>
 <section style="padding-top:20px"><div class="wrap">
   <div class="head c"><div class="eyebrow">Compare plans</div><h2>What's in each plan</h2></div>
-<table class="cmp"><tr><th>Feature</th><th>Launch</th><th>Operate</th><th>Scale</th></tr><tr class="grp"><td colspan="4">Know your numbers</td></tr><tr><td>Profit dashboard</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>P&amp;L, cash flow and inventory value</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Source</td></tr><tr><td>Product scanner, unlimited profiles</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Storefront tracking</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Bulk restriction checks</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>SmartScout market research</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Run the store</td></tr><tr><td>Purchasing and restock planning</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Repricer</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Protect and recover</td></tr><tr><td>Ungating help and supplier check</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Account health help</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Reimbursement audits, keep 100%</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>MYSC cost corrections</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Grow</td></tr><tr><td>Brand website, logo and pitch kit</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Ads management</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Listings and A+ content</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Creative studio images</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Keyword research</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Brand defense</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr></table>
+<table class="cmp"><tr><th>Feature</th><th>Launch</th><th>Operate</th><th>Scale</th></tr><tr class="grp"><td colspan="4">Know your numbers</td></tr><tr><td>Profit dashboard</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Monthly P&amp;L</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Cash flow and inventory value</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Source</td></tr><tr><td>Product scanner, unlimited profiles</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Storefront tracking</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Bulk restriction checks</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>SmartScout market research</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Run the store</td></tr><tr><td>Purchasing and restock planning</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Repricer</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Protect and recover</td></tr><tr><td>Ungating help and supplier check</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Account health help</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Reimbursement audits, keep 100%</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>MYSC cost corrections</td><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr class="grp"><td colspan="4">Grow</td></tr><tr><td>Brand website, logo and pitch kit</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Ads management</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Listings and A+ content</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Creative studio images</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Keyword research</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><td>Brand defense</td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr></table>
 </div></section>
 <section style="padding-top:20px"><div class="wrap">
   <div class="head c"><div class="eyebrow">What it replaces</div><h2>The same jobs, bought one tool at a time</h2></div>
@@ -330,7 +343,7 @@
 
 <footer><div class="wrap">
   <img src="assets/logo_dark.png" alt="SellHop">
-  <div class="fl"><a href="features">Features</a><a href="pricing">Pricing</a><a href="support">Support</a><a href="security">Security</a><a href="privacy">Privacy</a><a href="terms">Terms</a></div>
+  <div class="fl"><a href="features">Features</a><a href="pricing">Pricing</a><a href="support">Support</a><a href="security">Security</a><a href="privacy">Privacy</a><a href="terms">Terms</a><a href="https://app.getsellhop.com/partners">Partners</a></div>
   <div>© 2026 SellHop · Quickmitts LLC is the registered Amazon SP-API developer for SellHop. Billing and Amazon Ads services are handled by Miller Market LLC. · <a href="mailto:team@getsellhop.com">team@getsellhop.com</a> · Not affiliated with Amazon</div>
 </div></footer>
 </div>
