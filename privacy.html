@@ -272,7 +272,7 @@
 
 <header class="phead"><div class="wrap"><div class="eyebrow">Legal</div><h1>Privacy policy</h1><p>Last updated: December 2026</p></div></header>
 <section style="padding-top:10px"><div class="wrap prose">
-<p class="note"><b>Draft:</b> pending legal review.</p>
+<p class="note"><b>Draft:</b> for both founders to approve.</p>
   <p>SellHop is provided by two companies ("we", "us"), each for its own part:</p>
   <ul>
     <li><strong>Quickmitts LLC</strong> is the registered Amazon SP-API developer for SellHop. It connects to your Amazon seller account through Amazon's Selling Partner API, processes the seller data that connection provides, and runs SellHop's operations features (product scanner, storefront tracking, purchasing, restock and repricer).</li>
@@ -281,7 +281,7 @@
   <p>Each company handles your data under this policy, only for the features it provides. This policy explains what we collect when you use getsellhop.com and the SellHop app, why, and your choices.</p>
   <h2>Amazon data from the connections you approve</h2>
   <ul>
-    <li><strong>Selling Partner API (Quickmitts LLC):</strong> the seller reports and account data the operations features need. [TO VERIFY, Quickmitts LLC: the report types and data read.]</li>
+    <li><strong>Selling Partner API (Quickmitts LLC):</strong> your orders and sales, product listings and catalog details, prices and fees, stock at Amazon, stock history and storage fees, shipments to Amazon, removals, returns, reimbursements, payouts and payment details, your account health report, and which products you are approved to sell.</li>
     <li><strong>Amazon Ads (Miller Market LLC):</strong> your campaigns, ad reports and hour-by-hour ad figures, used for the ads features.</li>
     <li><strong>Shared between the two companies.</strong> When you connect Amazon, Quickmitts LLC gives the SellHop app, run by Miller Market LLC, the data below. The app uses it only for your own store's pages, alerts and emails:
       <ul>
@@ -321,17 +321,31 @@
     <li><strong>GitHub</strong> hosts this website, and the site loads its fonts from <strong>Google Fonts</strong>; both can see your browser's address when you visit.</li>
   </ul>
   <p>If you connect SellHop to your own AI assistant, the information you ask it to fetch goes to that assistant under your own account with its provider.</p>
-  <p>Providers that run parts of the service for Quickmitts LLC: [TO VERIFY, Quickmitts LLC: each provider and its role.]</p>
+  <p>Providers that run parts of the service for Quickmitts LLC:</p>
+  <ul>
+    <li><strong>Vercel</strong>: hosts the operations features.</li>
+    <li><strong>Supabase</strong>: stores their data.</li>
+    <li><strong>Amazon Web Services</strong>: passes on Amazon's notifications.</li>
+    <li><strong>Resend</strong>: sends emails.</li>
+    <li><strong>Keepa</strong>: product price and sales history, as above.</li>
+    <li><strong>Google</strong>: only if you connect Gmail or Google Sheets.</li>
+  </ul>
   <h2>How long we keep it</h2>
   <p>For Miller Market LLC's systems:</p>
   <ul>
     <li><strong>If you disconnect Amazon Ads:</strong> the refresh token is deleted at once and the hour-by-hour ad feed is switched off. The Amazon data cached from that connection is deleted within 30 days. Hour-by-hour ad totals (kept up to 120 days) stay with your account until your plan's data is deleted.</li>
     <li><strong>If your SellHop plan ends:</strong> your files, saved work and account data stay available to download for 30 days after we record the end of your plan, then are deleted. You can ask us to delete them sooner.</li>
     <li><strong>Reports uploaded for an audit:</strong> deleted within 24 hours; audit results from them, 7 days.</li>
+    <li><strong>Amazon payments read for your profit:</strong> up to 24 months of payments, fees, refunds and payouts, read again daily while you use SellHop. The copy is deleted 30 days after we stop reading it, for example after you disconnect Amazon or stop opening SellHop.</li>
     <li><strong>Security log:</strong> 365 days.</li>
     <li><strong>Backups:</strong> hosting snapshots are kept up to 5 days; encrypted nightly backups are kept 30 days (daily copies) and 12 months (monthly copies). Deleted data can remain in a backup until that backup expires.</li>
   </ul>
-  <p>For Quickmitts LLC's systems: [TO VERIFY, Quickmitts LLC: what happens to SP-API data when you disconnect Amazon, and when you cancel SellHop.]</p>
+  <p>For Quickmitts LLC's systems:</p>
+  <ul>
+    <li><strong>If you disconnect Amazon:</strong> the connection's token is deleted at once. The data that came from Amazon is deleted 30 days later.</li>
+    <li><strong>If your SellHop plan ends:</strong> reading from Amazon stops. The data that came from Amazon is kept for 12 months in case you come back, then deleted. The account owner can have it deleted sooner at any time.</li>
+    <li>What you typed or uploaded yourself stays until you delete it or ask us to.</li>
+  </ul>
   <p>The <a href="security" style="color:var(--ui);font-weight:600">security page</a> gives the same timelines.</p>
   <h2>Your choices</h2>
   <ul>
