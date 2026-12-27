@@ -293,11 +293,15 @@
   </ul>
   <h2>Files you upload</h2>
   <p>Separately from Amazon's data, you can upload reports, invoices, cost sheets, photos and case evidence. Invoices, delivery proofs and other documents can include personal information, such as names, addresses or phone numbers. Please remove or black out anything the feature doesn't need before you upload. Reports you upload for an audit are deleted within 24 hours; files you save to your account stay until you delete them or your plan ends (see below).</p>
+  <h2>Emails you forward to SellHop</h2>
+  <p>You can forward Amazon's case emails and your supplier invoices to private addresses SellHop gives your store. We keep Amazon's answer with the case it is about, and file each invoice with its attachments. Other Amazon emails that arrive there, such as orders or marketing, are not stored. We never ask for access to your inbox for this.</p>
+  <h2>Bank and card accounts</h2>
+  <p>If you connect a bank or card account (Quickmitts LLC), you sign in in Plaid's own window. We receive the accounts you choose and their transactions, never your bank login. When you disconnect, the connection ends at once.</p>
   <h2>Other information</h2>
   <ul>
     <li>Account details: your name, email address and business name.</li>
     <li>Billing: handled by Stripe. We never see or store your full card number.</li>
-    <li>Email signups: if you join our list, your email address and how you signed up.</li>
+    <li>Email signups: if you join our list, your email address, your first name if you give it, and how you signed up.</li>
     <li>Security events: sign-ins, connections and admin actions, kept to protect your account.</li>
   </ul>
   <h2>How we use it</h2>
@@ -311,14 +315,14 @@
   <p>Providers that run parts of the service for Miller Market LLC:</p>
   <ul>
     <li><strong>Fly.io</strong>: hosts the SellHop app and its stored data.</li>
-    <li><strong>Amazon Web Services</strong>: stores our encrypted nightly backups and receives the hour-by-hour Amazon Ads figures from Amazon.</li>
+    <li><strong>Amazon Web Services</strong>: stores our encrypted nightly backups and receives the hour-by-hour Amazon Ads figures from Amazon. It also receives the emails you forward to SellHop.</li>
     <li><strong>Stripe</strong>: payment processing.</li>
     <li><strong>Resend</strong>: delivers sign-in and account emails (your email address and the message).</li>
     <li><strong>Google Workspace</strong>: our support inbox, for messages you send to us.</li>
     <li><strong>Discord</strong>: sign-in, for members who choose to sign in with Discord.</li>
     <li><strong>Keepa</strong>: product price and sales history. It receives what is being looked up (product identifiers, barcodes, seller IDs or search filters), never your account details.</li>
     <li><strong>OpenAI and Google (Gemini)</strong>: generate and check product images and video in the creative studio. They receive the photos, product details and instructions you give that feature.</li>
-    <li><strong>GitHub</strong> hosts this website, and the site loads its fonts from <strong>Google Fonts</strong>; both can see your browser's address when you visit.</li>
+    <li><strong>systeme.io</strong>: hosts this website, keeps our email list and sends product news. The site loads its fonts from <strong>Google Fonts</strong>. Both can see your browser's address when you visit.</li>
   </ul>
   <p>If you connect SellHop to your own AI assistant, the information you ask it to fetch goes to that assistant under your own account with its provider.</p>
   <p>Providers that run parts of the service for Quickmitts LLC:</p>
@@ -329,6 +333,8 @@
     <li><strong>Resend</strong>: sends emails.</li>
     <li><strong>Keepa</strong>: product price and sales history, as above.</li>
     <li><strong>Google</strong>: only if you connect Gmail or Google Sheets.</li>
+    <li><strong>Plaid</strong>: only if you connect a bank or card account.</li>
+    <li><strong>Anthropic</strong> (Claude): only in features that say they use AI. It receives what that feature needs to answer, and may not train its models on it.</li>
   </ul>
   <h2>How long we keep it</h2>
   <p>For Miller Market LLC's systems:</p>
@@ -342,9 +348,11 @@
   </ul>
   <p>For Quickmitts LLC's systems:</p>
   <ul>
-    <li><strong>If you disconnect Amazon:</strong> the connection's token is deleted at once. The data that came from Amazon is deleted 30 days later.</li>
+    <li><strong>If you disconnect Amazon:</strong> the connection's token is deleted within 24 hours. The data that came from Amazon is deleted 30 days later.</li>
     <li><strong>If your SellHop plan ends:</strong> reading from Amazon stops. The data that came from Amazon is kept for 12 months in case you come back, then deleted. The account owner can have it deleted sooner at any time.</li>
     <li>What you typed or uploaded yourself stays until you delete it or ask us to.</li>
+    <li><strong>If you disconnect a bank or remove your own Keepa or other key:</strong> the bank connection is deleted at once, and a key within 24 hours. Bank transactions already read stay until you ask us to delete them, or your account is deleted.</li>
+    <li><strong>Backups:</strong> deleted data can remain in an encrypted backup for up to 90 days.</li>
   </ul>
   <p>The <a href="security" style="color:var(--ui);font-weight:600">security page</a> gives the same timelines.</p>
   <h2>Your choices</h2>
