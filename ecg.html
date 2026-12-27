@@ -270,7 +270,7 @@
     <a class="hide" href="pricing">Pricing</a>
     <a class="hide" href="support">Support</a>
     <a href="https://app.getsellhop.com/login">Sign in</a>
-    <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
+    <a class="btn" href="https://app.getsellhop.com/join/ecg/discord">Get started</a>
   </div>
 </div></nav>
 
@@ -283,7 +283,7 @@
     <div><a class="btn" href="https://app.getsellhop.com/join/ecg/discord">Confirm with Discord</a></div>
     <small>We only check that you have the ECG member role. Not on Discord? <a href="https://app.getsellhop.com/join/ecg">Use a member code</a>. One credit per member, for a new SellHop account. If you just joined ECG, sign up within 30 days.</small>
 </div>
-<p>Each plan includes everything in the one before it. Opening soon; plans can't be bought yet.</p>
+<p>Each plan includes everything in the one before it. Pay monthly, or yearly with two months free.</p>
   <div class="toggle" id="bill"><button class="on" data-b="m">Monthly</button><button data-b="y">Yearly: 2 months free</button></div>
 </div></header>
 <section style="padding-top:30px"><div class="wrap">
@@ -292,19 +292,19 @@
       <h3>Launch</h3><p class="who">For sellers getting their first products live.</p>
       <div class="price">$79<small> / month</small></div><div class="yr">or $790 a year</div>
       <ul><li>Profit dashboard and P&amp;L</li><li>Product scanner and storefront tracking</li><li>Ungating help and supplier check</li><li>Account health</li><li>Brand website, logo and pitch kit</li></ul>
-      <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
+      <a class="btn" href="https://app.getsellhop.com/join/ecg/discord">Confirm and choose a plan</a>
     </div>
     <div class="plan pop"><span class="badge">MOST POPULAR</span>
       <h3>Operate</h3><p class="who">For sellers running a store that needs managing.</p>
       <div class="price">$149<small> / month</small></div><div class="yr">or $1,490 a year</div>
       <ul><li class="all">Everything in Launch</li><li>Purchasing and restock planning</li><li>Repricer</li><li>Cash flow and inventory reports</li><li>Reimbursement audits and MYSC</li><li>SmartScout research</li></ul>
-      <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
+      <a class="btn" href="https://app.getsellhop.com/join/ecg/discord">Confirm and choose a plan</a>
     </div>
     <div class="plan">
       <h3>Scale</h3><p class="who">For sellers growing brands and ad spend.</p>
       <div class="price">$199<small> / month</small></div><div class="yr">or $1,990 a year</div>
       <ul><li class="all">Everything in Operate</li><li>Ads management</li><li>Listings and A+ content</li><li>Creative Studio images</li><li>Keyword and market research</li><li>Brand defense</li></ul>
-      <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
+      <a class="btn" href="https://app.getsellhop.com/join/ecg/discord">Confirm and choose a plan</a>
     </div>
   </div>
   <p class="plannote">Prices in US dollars. Change plans or cancel from your account at any time.</p></div></section>
@@ -373,6 +373,7 @@
     if(e.target.tagName!=='BUTTON')return; this.querySelectorAll('button').forEach(function(b){b.classList.remove('on')}); e.target.classList.add('on');
     var y=e.target.dataset.b==='y';
     cards.forEach(function(p){var m=p.dataset.m,yr=p.nextElementSibling; if(!yr.dataset.t)yr.dataset.t=yr.textContent; p.firstChild.nodeValue=y?M[m]:m; p.querySelector('small').textContent=y?' / year':' / month'; yr.textContent=y?'Two months free':yr.dataset.t;});
+    document.querySelectorAll('a[data-plan]').forEach(function(a){a.href=a.href.replace(/interval=\w+/,'interval='+(y?'year':'month'));});
   });
 })();
 </script>
