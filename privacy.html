@@ -270,23 +270,42 @@
   </div>
 </div></nav>
 
-<header class="phead"><div class="wrap"><div class="eyebrow">Legal</div><h1>Privacy policy</h1><p>Last updated: December 2026</p></div></header>
+<header class="phead"><div class="wrap"><div class="eyebrow">Legal</div><h1>Privacy policy</h1><p>Last updated: December 27, 2026</p></div></header>
 <section style="padding-top:10px"><div class="wrap prose">
-<p class="note"><b>Draft:</b> pending legal review.</p>
   <p>SellHop is provided by two companies ("we", "us"), each for its own part:</p>
   <ul>
     <li><strong>Quickmitts LLC</strong> is the registered Amazon SP-API developer for SellHop. It connects to your Amazon seller account through Amazon's Selling Partner API, processes the seller data that connection provides, and runs SellHop's operations features (product scanner, storefront tracking, purchasing, restock and repricer).</li>
-    <li><strong>Miller Market LLC</strong> handles billing and the Amazon Ads connection, and runs the SellHop app and its account, recovery, profit, ads and listings features, which process the seller data you connect and the files you add.</li>
+    <li><strong>Miller Market LLC</strong> handles billing and the Amazon Ads connection today, and runs the SellHop app and its account, recovery, profit, ads and listings features, which process your Amazon Ads data and the files you add.</li>
   </ul>
-  <p>Both companies handle your data under this policy, each only for the features it provides. This policy explains what we collect when you use getsellhop.com and the SellHop app, why, and your choices.</p>
-  <h2>What we collect</h2>
+  <p>Each company handles your data under this policy, only for the features it provides. This policy explains what we collect when you use getsellhop.com and the SellHop app, why, and your choices.</p>
+  <h2>Amazon data from the connections you approve</h2>
   <ul>
-    <li><b>Account details:</b> your name, email address and business name.</li>
-    <li><b>Billing:</b> handled by Stripe. We never see or store your full card number.</li>
-    <li><b>Amazon data you connect:</b> the seller reports our features need, such as inventory, ledger, reimbursements, fees, settlements and ad reports. We never request buyer personal information.</li>
-    <li><b>Files you add:</b> invoices, cost sheets, photos and case evidence you save to your account.</li>
-    <li><b>Email signups:</b> if you join our list, your email address and how you signed up.</li>
-    <li><b>Basic usage:</b> sign-in times and security events, kept to protect your account.</li>
+    <li><strong>Selling Partner API (Quickmitts LLC):</strong> your orders and sales, product listings and catalog details, prices and fees, stock at Amazon, stock history and storage fees, shipments to Amazon, removals, returns, reimbursements, payouts and payment details, your account health report, and which products you are approved to sell.</li>
+    <li><strong>Amazon Ads (Miller Market LLC):</strong> your campaigns, ad reports and hour-by-hour ad figures, used for the ads features.</li>
+    <li><strong>Shared between the two companies.</strong> When you connect Amazon, Quickmitts LLC gives the SellHop app, run by Miller Market LLC, the data below. The app uses it only for your own store's pages, alerts and emails:
+      <ul>
+        <li><strong>For recovery</strong> (finding units and money Amazon owes you): inventory ledger, reimbursements, removal orders and shipments, customer returns (with the reason and comment Amazon shows you), refunds and fees, A-to-z claim charges, units shipped and received, Amazon's fee estimates, and the purchase costs you entered.</li>
+        <li><strong>For profit and reports:</strong> the payments, fees and deposits in your Amazon settlements, order lines (order number, product, quantity, price, date and status), sales and visits by product, stock at Amazon, storage fees, ad spend and sales by product, and your purchase costs.</li>
+      </ul>
+      Order numbers are included because claims and payments are matched by them. Names, street addresses, phone numbers and email addresses of buyers are not.</li>
+    <li>We never request buyer personal information from Amazon. For each order, Quickmitts LLC saves the state it was delivered to and the first three digits of the ZIP code, never the full ZIP code or the address.</li>
+  </ul>
+  <h2>Files you upload</h2>
+  <p>Separately from Amazon's data, you can upload reports, invoices, cost sheets, photos and case evidence. Invoices, delivery proofs and other documents can include personal information, such as names, addresses or phone numbers. Please remove or black out anything the feature doesn't need before you upload. Reports you upload for an audit are deleted within 24 hours; files you save to your account stay until you delete them or ask us to (see below).</p>
+  <h2>Emails you forward to SellHop</h2>
+  <p>You can forward Amazon's case emails and your supplier invoices to private addresses SellHop gives your store. We keep Amazon's answer with the case it is about, and file each invoice with its attachments. Other Amazon emails that arrive there, such as orders or marketing, are not stored. We never ask for access to your inbox for this.</p>
+  <h2>Google accounts you connect</h2>
+  <p>If you connect Gmail (Quickmitts LLC), SellHop can only send the emails you approve from your address. It can't read, search or delete anything in your mailbox. Each email it sends carries a reply address that SellHop receives, so the answer reaches your SellHop account. We save the answer, who sent it and when, next to the email it answers. If you forward bounce notices or answers to that address, only the ones about an email SellHop sent for you are kept.</p>
+  <p>If you connect Google Sheets, SellHop can open only the sheets you pick.</p>
+  <p>We use what we receive from Google only for these features. We don't sell it, use it for advertising, or use it to train AI models. SellHop's use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+  <h2>Bank and card accounts</h2>
+  <p>If you connect a bank or card account (Quickmitts LLC), you sign in in Plaid's own window. We receive the accounts you choose and their transactions, never your bank login. When you disconnect, the connection ends at once.</p>
+  <h2>Other information</h2>
+  <ul>
+    <li>Account details: your name, email address and business name.</li>
+    <li>Billing: handled by Stripe. We never see or store your full card number.</li>
+    <li>Email signups: if you join our list, your email address, your first name if you give it, and how you signed up.</li>
+    <li>Security events: sign-ins, connections and admin actions, kept to protect your account.</li>
   </ul>
   <h2>How we use it</h2>
   <ul>
@@ -296,17 +315,64 @@
   </ul>
   <p>We do not sell your data. We do not share your products, suppliers or numbers with other sellers.</p>
   <h2>Who we share it with</h2>
-  <p>Only the providers that run the service for us: hosting, payment processing (Stripe), email delivery, and the data providers our research features use. Each gets only what its job needs.</p>
+  <p>Providers that run parts of the service for Miller Market LLC:</p>
+  <ul>
+    <li><strong>Fly.io</strong>: hosts the SellHop app and its stored data.</li>
+    <li><strong>Amazon Web Services</strong>: stores our encrypted nightly backups and receives the hour-by-hour Amazon Ads figures from Amazon. It also receives the emails you forward to SellHop.</li>
+    <li><strong>Stripe</strong>: payment processing.</li>
+    <li><strong>Resend</strong>: delivers sign-in and account emails (your email address and the message).</li>
+    <li><strong>Google Workspace</strong>: our support inbox, for messages you send to us.</li>
+    <li><strong>Discord</strong>: sign-in, for members who choose to sign in with Discord.</li>
+    <li><strong>Google</strong>: only if you connect Google Sheets or back up your files to Google Drive. SellHop sees only the files it makes and the ones you pick.</li>
+    <li><strong>USPS, UPS, FedEx and DHL</strong>: a tracking number, when SellHop checks whether a package was delivered.</li>
+    <li><strong>Keepa</strong>: product price and sales history. It receives what is being looked up (product identifiers, barcodes, seller IDs or search filters), never your account details.</li>
+    <li><strong>OpenAI and Google (Gemini)</strong>: generate and check product images and video in the creative studio. They receive the photos, product details and instructions you give that feature.</li>
+    <li><strong>systeme.io</strong>: hosts this website, keeps our email list and sends product news. The site loads its fonts from <strong>Google Fonts</strong>. Both can see your browser's address when you visit.</li>
+  </ul>
+  <p>If you connect SellHop to your own AI assistant, the information you ask it to fetch goes to that assistant under your own account with its provider.</p>
+  <p>Providers that run parts of the service for Quickmitts LLC:</p>
+  <ul>
+    <li><strong>Vercel</strong>: hosts the operations features.</li>
+    <li><strong>Supabase</strong>: stores their data.</li>
+    <li><strong>Amazon Web Services</strong>: passes on Amazon's notifications.</li>
+    <li><strong>Resend</strong>: sends emails, and receives the answers to emails SellHop sent for you.</li>
+    <li><strong>Keepa</strong>: product price and sales history, as above.</li>
+    <li><strong>Google</strong>: only if you connect Gmail or Google Sheets.</li>
+    <li><strong>Plaid</strong>: only if you connect a bank or card account.</li>
+    <li><strong>Apollo</strong>: business contact details for brands and suppliers, only if your account includes contact search. It receives the brand's name or website and the job titles to look for, never your store's data.</li>
+    <li><strong>Wikidata and Wikimedia Commons</strong>: to find a brand's website and logo. They receive the brand's name or website, never your store's data.</li>
+    <li><strong>MillionVerifier</strong>: only if you add your own MillionVerifier key. It receives the email address being checked.</li>
+    <li><strong>Anthropic</strong> (Claude): only in features that say they use AI. It receives what that feature needs to answer, and may not train its models on it.</li>
+  </ul>
   <h2>How long we keep it</h2>
-  <p>Amazon data is kept while your account is active, up to 18 months of history. When you cancel or disconnect, it is deleted within 30 days, and backups clear within 5 days after that. See our <a href="security" style="color:var(--ui)">security page</a> for details.</p>
+  <p>For Miller Market LLC's systems:</p>
+  <ul>
+    <li><strong>If you disconnect Amazon Ads:</strong> the refresh token is deleted at once and the hour-by-hour ad feed is switched off. The Amazon data cached from that connection is deleted within 30 days. Hour-by-hour ad totals (kept up to 120 days) stay with your account until your plan's data is deleted.</li>
+    <li><strong>If your SellHop plan ends:</strong> you can download your files and saved work for 30 days after we record the end of your plan. Then we delete your saved work and your case records. The numbers built from your Amazon data are deleted within 30 days of your plan ending. We keep your sign-in email and your billing records. You can ask us to delete your data sooner.</li>
+    <li><strong>Reports uploaded for an audit:</strong> deleted within 24 hours; audit results from them, 7 days.</li>
+    <li><strong>Amazon payments read for your profit:</strong> up to 24 months of payments, fees, refunds and payouts, read again daily while you use SellHop. The copy is deleted within 30 days after we stop reading it, for example after you disconnect Amazon or stop opening SellHop.</li>
+    <li><strong>Security log:</strong> 365 days.</li>
+    <li><strong>Backups:</strong> hosting snapshots are kept up to 5 days; encrypted nightly backups are kept 30 days (daily copies) and 12 months (monthly copies). Deleted data can remain in a backup until that backup expires.</li>
+  </ul>
+  <p>For Quickmitts LLC's systems:</p>
+  <ul>
+    <li><strong>If you disconnect Amazon:</strong> the connection's token is deleted within 24 hours. The data that came from Amazon is deleted within 30 days.</li>
+    <li><strong>If your SellHop plan ends:</strong> reading from Amazon stops, and the data that came from Amazon is deleted within 30 days. The account owner can have it deleted sooner at any time. If you come back later, connect Amazon again and your history loads again.</li>
+    <li>What you typed or uploaded yourself, including everything on your Files page, stays until you delete it or ask us to.</li>
+    <li>If you disconnect Gmail, the connection's token is deleted at once. When your plan ends, it is deleted within 30 days, and so are the answers to emails SellHop sent for you.</li>
+    <li>Your purchase records stay the same way. That includes the product names and pictures on them, and the write-offs SellHop made on them from your removal and stock reports.</li>
+    <li><strong>If you disconnect a bank or remove your own Keepa or other key:</strong> the bank connection is deleted at once, and a key within 24 hours. Bank transactions already read stay until you ask us to delete them, or your account is deleted.</li>
+    <li><strong>Backups:</strong> deleted data can remain in an encrypted backup for up to 90 days.</li>
+  </ul>
+  <p>The <a href="security" style="color:var(--ui);font-weight:600">security page</a> gives the same timelines.</p>
   <h2>Your choices</h2>
   <ul>
-    <li>Disconnect Amazon at any time from your account or in Seller Central.</li>
-    <li>Ask us for a copy of your data, or to delete it, by emailing team@getsellhop.com.</li>
+    <li>Disconnect Amazon at any time from Seller Central (Manage your apps) or your Amazon Ads account settings.</li>
+    <li>Ask us for a copy of your data, or to delete it, by emailing <a href="mailto:team@getsellhop.com" style="color:var(--ui);font-weight:600">team@getsellhop.com</a>.</li>
     <li>Unsubscribe from marketing emails with the link in any email.</li>
   </ul>
   <h2>Contact</h2>
-  <p>Quickmitts LLC (Amazon seller data and operations features) and Miller Market LLC (billing, Amazon Ads and the SellHop app), team@getsellhop.com</p>
+  <p>Quickmitts LLC (Amazon seller data and operations features) and Miller Market LLC (billing, Amazon Ads and the SellHop app), <a href="mailto:team@getsellhop.com" style="color:var(--ui);font-weight:600">team@getsellhop.com</a>.</p>
 </div></section>
 
 <footer><div class="wrap">
