@@ -1,0 +1,370 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet"><style>body{margin:0;background:#F0FDFA}</style><style>
+.sh{--ink:#0C2348;--accent:#14B8A6;--ui:#0F766E;--canvas:#F0FDFA;--night:#09182E;--ondark:#2DD4BF;--muted:#465770;--line:#D5E7E4;--card:#FFFFFF;
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--canvas);line-height:1.55;-webkit-font-smoothing:antialiased}
+.sh *{box-sizing:border-box;margin:0;padding:0}
+.sh a{color:inherit;text-decoration:none}
+.sh h1,.sh h2,.sh h3{font-family:Manrope,Inter,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.08}
+.sh .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.sh .eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ui)}
+.sh .btn{display:inline-block;background:var(--ui);color:#fff;font-weight:600;font-size:16px;padding:14px 26px;border-radius:10px;transition:transform .15s,background .15s}
+.sh .btn:hover{background:#115E59;transform:translateY(-1px)}
+.sh .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.sh .btn.ghost:hover{background:#fff}
+/* nav */
+.sh nav{position:sticky;top:0;z-index:20;background:rgba(240,253,250,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.sh nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.sh nav img{height:30px;display:block}
+.sh nav .links{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500;color:var(--muted);white-space:nowrap}
+.sh nav .links a:hover{color:var(--ink)}
+.sh nav .btn{padding:10px 18px;font-size:14px}
+/* hero */
+.sh .hero{padding:84px 0 40px;text-align:center;position:relative;overflow:hidden}
+.sh .hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(12,35,72,.09) 1px,transparent 1px);background-size:22px 22px;mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 70%);pointer-events:none}
+.sh .hero h1{font-size:clamp(44px,7.4vw,84px);margin:16px 0 22px;position:relative}
+.sh .hero h1 span{display:block;color:var(--ui)}
+.sh .hero p.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:640px;margin:0 auto 32px;position:relative}
+.sh .hero .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
+.sh .hero .fine{margin-top:16px;font-size:14px;color:var(--muted);position:relative}
+/* app mock */
+.sh .mock{margin:56px auto 0;max-width:980px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -30px rgba(12,35,72,.35);display:grid;grid-template-columns:190px 1fr;overflow:hidden;text-align:left;position:relative}
+.sh .mock .side{background:#E6F7F4;border-right:1px solid var(--line);padding:18px 14px;font-size:13.5px}
+.sh .mock .side img{height:20px;margin:2px 6px 18px}
+.sh .mock .side div{padding:8px 10px;border-radius:8px;color:var(--muted);display:flex;align-items:center;gap:9px}
+.sh .mock .side div i{width:7px;height:7px;border-radius:50%;background:#C9BFB8;display:inline-block}
+.sh .mock .side div.on{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 0 var(--line)}
+.sh .mock .side div.on i{background:var(--accent)}
+.sh .mock .main{padding:22px 24px}
+.sh .mock .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px}
+.sh .mock .top h3{font-size:19px}
+.sh .mock .top span{font-size:10.5px;letter-spacing:.12em;color:#9AA6B8;font-weight:600}
+.sh .mock .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.sh .mock .kpi{background:var(--canvas);border-radius:10px;padding:12px}
+.sh .mock .kpi small{display:block;font-size:11.5px;color:var(--muted)}
+.sh .mock .kpi b{font-family:Manrope,Inter,sans-serif;font-size:22px}
+.sh .mock .kpi b.up{color:#1E7A4C}
+.sh .mock .chart{background:var(--canvas);border-radius:10px;padding:12px 12px 4px}
+.sh .mock .chart small{font-size:11.5px;color:var(--muted);font-weight:600}
+.sh .mock .rows{margin-top:12px;font-size:12.5px}
+.sh .mock .rows div{display:flex;justify-content:space-between;padding:8px 2px;border-top:1px solid #F1E8E2}
+.sh .mock .rows em{font-style:normal;font-weight:600;color:var(--ui)}
+/* sections */
+.sh section{padding:96px 0}
+.sh .head{max-width:720px;margin-bottom:46px}
+.sh .head.c{margin-left:auto;margin-right:auto;text-align:center}
+.sh .head h2{font-size:clamp(32px,4.4vw,48px);margin:12px 0 14px}
+.sh .head p{font-size:18px;color:var(--muted)}
+/* pains */
+.sh .pains{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.sh .pain{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:flex;gap:14px;font-size:16px}
+.sh .pain:before{content:"\00d7";flex:none;width:28px;height:28px;border-radius:50%;background:#CCFBF1;color:var(--ui);font-weight:700;display:grid;place-items:center;font-size:18px;line-height:1}
+.sh .punch{margin-top:28px;font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:22px}
+/* dark */
+.sh .dark{background:var(--night);color:#fff}
+.sh .dark .eyebrow{color:var(--ondark)}
+.sh .dark .head p{color:#B7C4D8}
+.sh .dark .btn{background:var(--ondark);color:var(--night)}
+.sh .dark .btn:hover{background:#ff936f}
+.sh .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sh .feat{background:rgba(255,255,255,.04);border:1px solid rgba(183,196,216,.16);border-radius:16px;padding:26px}
+.sh .feat .n{font-family:Manrope,Inter,sans-serif;font-weight:800;color:var(--ondark);font-size:14px;letter-spacing:.08em}
+.sh .feat h3{font-size:21px;margin:10px 0 8px}
+.sh .feat p{color:#B7C4D8;font-size:15.5px}
+/* savings */
+.sh table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:15.5px}
+.sh th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:16px 20px;background:#E6F7F4}
+.sh td{padding:15px 20px;border-top:1px solid #F1E8E2;vertical-align:top}
+.sh td.price{color:var(--muted);white-space:nowrap}
+.sh td .tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:#CCFBF1;color:var(--ui)}
+.sh tr.total td{background:var(--ink);color:#fff;font-weight:600;font-family:Manrope,Inter,sans-serif;font-size:17px}
+.sh tr.total td.price{color:#fff}
+.sh tr.total .tag{background:var(--ondark);color:var(--night)}
+.sh .src{font-size:13px;color:var(--muted);margin-top:14px}
+/* plans */
+.sh .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.sh .plan{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 26px;display:flex;flex-direction:column}
+.sh .plan.pop{border:2px solid var(--accent);box-shadow:0 24px 60px -30px rgba(20,184,166,.45);position:relative}
+.sh .plan .badge{position:absolute;top:-13px;left:26px;background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;letter-spacing:.04em}
+.sh .plan h3{font-size:24px}
+.sh .plan .who{color:var(--muted);font-size:15px;margin:6px 0 18px;min-height:46px}
+.sh .plan .price{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:46px;letter-spacing:-.03em}
+.sh .plan .price small{font-size:16px;font-weight:600;color:var(--muted);letter-spacing:0}
+.sh .plan .yr{font-size:13.5px;color:var(--muted);margin:4px 0 22px}
+.sh .plan ul{list-style:none;display:grid;gap:10px;margin-bottom:26px;font-size:15px}
+.sh .plan li{display:flex;gap:10px}
+.sh .plan li:before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:#CCFBF1 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.5 2.4L12 5.3' fill='none' stroke='%23AA3219' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.sh .plan li.all{font-weight:600}
+.sh .plan .btn{margin-top:auto;text-align:center}
+.sh .plan:not(.pop) .btn{background:var(--ink)}
+.sh .plan:not(.pop) .btn:hover{background:#1a3566}
+.sh .plannote{text-align:center;color:var(--muted);font-size:15px;margin-top:24px}
+/* faq */
+.sh .faqgrid{display:grid;grid-template-columns:1fr 1.6fr;gap:56px}
+.sh details{border-top:1px solid var(--line);padding:20px 0}
+.sh details:last-child{border-bottom:1px solid var(--line)}
+.sh summary{cursor:pointer;font-family:Manrope,Inter,sans-serif;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.sh summary::-webkit-details-marker{display:none}
+.sh summary:after{content:"+";color:var(--ui);font-size:24px;line-height:1}
+.sh details[open] summary:after{content:"\2212"}
+.sh details p{margin-top:10px;color:var(--muted);font-size:16px}
+.sh .contact{margin-top:18px;font-size:16px;color:var(--muted)}
+.sh .contact a{color:var(--ui);font-weight:600}
+/* close */
+.sh .close{text-align:center}
+.sh .close h2{font-size:clamp(40px,6vw,68px)}
+.sh .close h2 span{color:var(--ondark);display:block}
+.sh .close p{color:#B7C4D8;font-size:18px;max-width:560px;margin:20px auto 30px}
+.sh .close img.m{height:86px;margin-bottom:22px}
+.sh footer{background:var(--night);color:#8D9BB3;border-top:1px solid rgba(183,196,216,.14);padding:30px 0;font-size:14px}
+.sh footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.sh footer img{height:24px}
+.sh footer .fl{display:flex;flex-wrap:wrap;gap:10px 22px}
+.sh footer a:hover{color:#fff}
+/* stats */
+.sh .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sh .stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.sh .stat b{display:block;font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:38px;letter-spacing:-.02em;color:var(--ui)}
+.sh .stat span{color:var(--muted);font-size:15px}
+.sh .disc{font-size:13px;color:var(--muted);margin-top:14px}
+/* prompt cards */
+.sh .prompts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sh .pc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.sh .pc .ask{align-self:flex-end;background:var(--ink);color:#fff;border-radius:14px 14px 4px 14px;padding:10px 14px;font-size:14.5px;max-width:92%}
+.sh .pc .ans{background:var(--canvas);border-radius:14px 14px 14px 4px;padding:10px 14px;font-size:14.5px;color:var(--ink)}
+.sh .pc .tg{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--ui);text-transform:uppercase}
+/* calculator */
+.sh .calc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.sh .calc label.h{display:block;font-family:Manrope,Inter,sans-serif;font-weight:700;margin-bottom:10px}
+.sh .calc input[type=range]{width:100%;accent-color:#0F766E}
+.sh .calc .val{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:28px;margin:4px 0 18px}
+.sh .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.sh .chips button{font:inherit;font-size:14px;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer}
+.sh .chips button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.sh .outs{display:grid;gap:12px}
+.sh .out{border-radius:14px;padding:18px 20px;background:var(--canvas)}
+.sh .out small{display:block;color:var(--muted);font-size:14px}
+.sh .out b{font-family:Manrope,Inter,sans-serif;font-size:30px;font-weight:800}
+.sh .out.bad b{color:var(--ui)}
+.sh .out.good{background:var(--ink);color:#fff}
+.sh .out.good small{color:#B7C4D8}
+/* steps + nevers */
+.sh .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.sh .step{background:rgba(255,255,255,.04);border:1px solid rgba(183,196,216,.16);border-radius:16px;padding:26px}
+.sh .step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ondark);color:var(--night);font-family:Manrope,Inter,sans-serif;font-weight:800;margin-bottom:14px}
+.sh .step h3{font-size:20px;margin-bottom:8px}
+.sh .step p{color:#B7C4D8;font-size:15.5px}
+.sh .never{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.sh .never div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-size:16px;font-weight:500}
+.sh .never div:before{content:"Never ";color:var(--ui);font-weight:700}
+@media (max-width:860px){
+  .sh .stats{grid-template-columns:repeat(2,1fr)}
+  .sh .prompts,.sh .steps,.sh .never,.sh .calc{grid-template-columns:1fr}
+  .sh .stat b{font-size:30px}
+  .sh nav .links a.hide{display:none}
+  .sh nav .links{gap:14px}
+  .sh .mock{grid-template-columns:1fr}
+  .sh .mock .side{display:none}
+  .sh .mock .kpis{grid-template-columns:repeat(2,1fr)}
+  .sh .pains,.sh .grid3,.sh .plans,.sh .faqgrid{grid-template-columns:1fr}
+  .sh .faqgrid{gap:10px}
+  .sh section{padding:68px 0}
+  .sh .plan.pop{order:-1}
+  .sh table{font-size:14px}
+  .sh th,.sh td{padding:12px 12px}
+  .sh td.price{white-space:normal}
+}
+
+.sh .phead{padding:76px 0 30px;text-align:center}
+.sh .phead h1{font-size:clamp(38px,5.6vw,64px);margin:14px 0 16px}
+.sh .phead h1 span{color:var(--ui)}
+.sh .phead p{font-size:19px;color:var(--muted);max-width:660px;margin:0 auto}
+.sh .prose{max-width:760px;margin:0 auto;font-size:16.5px}
+.sh .prose h2{font-size:26px;margin:38px 0 12px}
+.sh .prose h3{font-size:19px;margin:24px 0 8px}
+.sh .prose p,.sh .prose li{color:#2c3d5c;margin-bottom:10px}
+.sh .prose ul{padding-left:22px;margin-bottom:12px}
+.sh .prose .note{background:#CCFBF1;border-radius:12px;padding:14px 18px;color:var(--ink);font-size:15px}
+.sh .prose table{font-size:15px;margin:10px 0 18px}
+.sh .tier{display:grid;grid-template-columns:260px 1fr;gap:34px;padding:46px 0;border-top:1px solid var(--line)}
+.sh .tier:first-child{border-top:0}
+.sh .tier .side .tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;background:#CCFBF1;color:var(--ui);margin-bottom:12px}
+.sh .tier .side h2{font-size:30px;margin-bottom:8px}
+.sh .tier .side p{color:var(--muted)}
+.sh .tier .side .p{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:22px;margin-top:12px}
+.sh .fgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.sh .fc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.sh .fc h3{font-size:18px;margin-bottom:6px}
+.sh .fc p{color:var(--muted);font-size:15px}
+.sh .cmp td:not(:first-child),.sh .cmp th:not(:first-child){text-align:center;width:120px}
+.sh .cmp .y{color:var(--ui);font-weight:700}
+.sh .cmp .n{color:#B7C4D8}
+.sh .cmp tr.grp td{background:#E6F7F4;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sh .toggle{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px;margin-top:22px}
+.sh .toggle button{font:inherit;font-size:14.5px;font-weight:600;border:0;background:transparent;color:var(--muted);padding:9px 18px;border-radius:999px;cursor:pointer}
+.sh .toggle button.on{background:var(--ink);color:#fff}
+.sh .demo{display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
+.sh .demo:first-child{border-top:0}
+.sh .demo h2{font-size:30px;margin:10px 0 12px}
+.sh .demo p{color:var(--muted);font-size:16.5px;margin-bottom:12px}
+.sh .demo ul{list-style:none;display:grid;gap:8px;font-size:15.5px}
+.sh .demo li:before{content:"\2192  ";color:var(--ui);font-weight:700}
+.sh .scr{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 60px -30px rgba(12,35,72,.35);padding:20px;font-size:13.5px}
+.sh .scr .bar{display:flex;justify-content:space-between;margin-bottom:14px}
+.sh .scr .bar b{font-family:Manrope,Inter,sans-serif;font-size:16px}
+.sh .scr .bar span{font-size:10.5px;letter-spacing:.12em;color:#9AA6B8;font-weight:600}
+.sh .scr .kp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.sh .scr .kp div{background:var(--canvas);border-radius:10px;padding:10px}
+.sh .scr .kp small{display:block;color:var(--muted);font-size:11.5px}
+.sh .scr .kp b{font-family:Manrope,Inter,sans-serif;font-size:19px}
+.sh .scr table{border:0;border-radius:0;font-size:13px}
+.sh .scr th{padding:8px 8px;font-size:10.5px;background:transparent}
+.sh .scr td{padding:8px 8px}
+.sh .pill{display:inline-block;font-size:11.5px;font-weight:600;padding:2px 9px;border-radius:999px}
+.sh .pill.g{background:#E3F3EA;color:#1E7A4C}.sh .pill.o{background:#CCFBF1;color:var(--ui)}.sh .pill.b{background:#E6ECF5;color:var(--ink)}
+.sh .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sh .signup{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;max-width:620px;margin:0 auto;text-align:center}
+.sh .signup form{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.sh .signup input{flex:1;min-width:200px;font:inherit;font-size:16px;padding:13px 16px;border:1.5px solid var(--line);border-radius:10px}
+.sh .signup button{border:0;cursor:pointer;font-family:inherit}
+.sh .signup .ok{display:none;margin-top:14px;color:#1E7A4C;font-weight:600}
+@media (max-width:860px){
+  .sh .tier,.sh .demo{grid-template-columns:1fr;gap:20px}
+  .sh .fgrid,.sh .cards3{grid-template-columns:1fr}
+  .sh .cmp td:not(:first-child),.sh .cmp th:not(:first-child){width:auto}
+}
+@media (max-width:380px){.sh nav img{height:24px}.sh nav .btn{padding:8px 12px;font-size:13px}.sh nav .links{gap:10px;font-size:14px}}
+
+
+
+
+
+
+
+/* features page */
+.sh .fxhero{padding:72px 0 26px}.sh .fxhero h1{font-size:clamp(38px,5vw,60px);max-width:15ch;margin:0 0 18px}.sh .fxhero p{font-size:19px;color:var(--muted);max-width:60ch;margin:0 0 26px}
+.sh .fxhero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.sh .fxjump{position:sticky;top:68px;z-index:15;background:var(--canvas);border-bottom:1px solid var(--line)}
+.sh .fxjump .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}.sh .fxjump .wrap::-webkit-scrollbar{display:none}
+.sh .fxjump a{white-space:nowrap;font-size:14.5px;font-weight:600;color:var(--muted);padding:8px 14px;border-radius:999px}.sh .fxjump a:hover{background:#fff;color:var(--ink)}.sh .fxjump a.on{background:var(--ink);color:#fff}
+.sh .fxw{max-width:1280px}
+.sh .fxs{padding:64px 0 30px;scroll-margin-top:112px}.sh .fxs h2{font-size:clamp(28px,3.2vw,40px);margin:0 0 10px}.sh .fxs .ln{font-size:17.5px;color:var(--muted);max-width:64ch;margin:0 0 28px}
+.sh .fx{position:relative;display:grid;grid-template-columns:minmax(280px,360px) 1fr;column-gap:36px;align-items:start;align-content:start}
+.sh .fx details{grid-column:1;border-top:1px solid var(--line)}.sh .fx details:last-of-type{border-bottom:1px solid var(--line)}
+.sh .fx summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 4px;font-weight:600;font-size:17px;color:var(--ink)}.sh .fx summary::-webkit-details-marker{display:none}
+.sh .fx summary:hover{color:var(--ui)}.sh .fx summary:focus-visible{outline:2px solid var(--ui);outline-offset:2px;border-radius:6px}
+.sh .fx summary::after{margin-left:0!important;float:none!important;position:static!important}.sh .fx details{padding:0!important;margin:0!important;background:none!important}.sh nav .wrap,.sh footer .wrap{max-width:1280px}
+.sh .fx summary i{margin-left:auto;font-style:normal;font-size:12px;font-weight:600;color:var(--muted);white-space:nowrap}.sh .fx details[open] summary i{color:var(--ui)}
+.sh .fx details[open]>summary{color:var(--ui);padding-bottom:6px}
+.sh .fx .tx{padding:0 4px 18px;font-size:15.5px;color:var(--muted)}.sh .fx .tx p{margin:0 0 10px}.sh .fx .tx small{display:block;font-size:13.5px;margin:0 0 10px}.sh .fx .tx a{color:var(--ui);font-weight:600}.sh .fx .tx a:hover{text-decoration:underline}
+.sh .fx .pic{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 24px 60px -34px rgba(12,35,72,.45)}.sh .fx .pic img{display:block;width:100%;height:auto}
+.sh .fx .say{padding:44px 46px}.sh .fx .say h3{font-size:25px;margin:0 0 10px}.sh .fx .say p{color:var(--muted);margin:0 0 16px;max-width:52ch}.sh .fx .say ul{list-style:none;margin:0 0 20px;padding:0}.sh .fx .say li{padding:13px 0;border-top:1px solid var(--line);font-weight:600;font-size:17px;line-height:1.45}
+@media(min-width:961px){.sh .fx{min-height:var(--h,600px)}.sh .fx .pic{position:absolute;top:0;right:0;left:calc(clamp(280px,28.1%,360px) + 36px)}}
+@media(max-width:960px){.sh .fx{display:block}.sh .fx .pic{margin:4px 0 20px}.sh .fx .say{padding:22px 20px}.sh .fxs{padding:46px 0 14px}.sh .fxhero{padding:46px 0 20px}.sh .fxjump{top:68px}}
+@media(max-width:600px){.sh .fx .pic:not(.say){max-height:330px}.sh .fx .pic img{width:168%;max-width:none}}
+.sh nav .mnu{display:none;position:relative}.sh nav .mnu summary{list-style:none;cursor:pointer;font-weight:600;color:var(--ink);padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}.sh nav .mnu summary::-webkit-details-marker{display:none}.sh nav .mnu summary::after{content:none}
+.sh nav .mnu div{position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 60px -24px rgba(12,35,72,.45);padding:8px;min-width:200px}.sh nav .mnu div a{display:block;padding:12px 14px;border-radius:8px;color:var(--ink);font-weight:500}.sh nav .mnu div a:hover{background:var(--canvas)}
+@media(max-width:860px){.sh nav .hide,.sh nav .si{display:none!important}.sh nav .mnu{display:block}.sh nav .links{gap:10px}}
+@media(max-width:480px){.sh nav .btn{padding:10px 13px;font-size:14px}.sh nav .mnu summary{padding:8px 12px;font-size:14px}.sh nav img{height:26px}}
+.sh .fxask{scroll-margin-top:112px;background:var(--night);color:#fff;padding:76px 0;margin-top:70px}.sh .fxask h2{font-size:clamp(28px,3.2vw,40px);max-width:20ch;margin:0 0 12px}.sh .fxask .ln{color:#B9C7DA;font-size:17.5px;max-width:62ch;margin:0 0 30px}
+.sh .fxask dl{display:grid;grid-template-columns:repeat(2,1fr);column-gap:48px;margin:0}.sh .fxask div.q{border-top:1px solid rgba(255,255,255,.16);padding:18px 0}.sh .fxask dt{font-weight:600;font-size:17.5px}.sh .fxask dd{margin:4px 0 0;color:#B9C7DA;font-size:15.5px}.sh .fxask .nt{margin:26px 0 0;color:#B9C7DA;font-size:14.5px;max-width:70ch}
+@media(max-width:800px){.sh .fxask dl{grid-template-columns:1fr}}
+.sh .fxend{padding:76px 0;text-align:center}.sh .fxend h2{font-size:clamp(28px,3.4vw,42px);margin:0 0 14px}.sh .fxend p{color:var(--muted);font-size:17.5px;margin:0 auto 24px;max-width:54ch}.sh .fxend .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.sh .fxhero,.sh .fxs,.sh .fxask,.sh .fxhero h1,.sh .fx p,.sh .fx summary{text-align:left}
+/* end features page */
+</style>
+<div class="sh">
+<nav><div class="wrap">
+  <a href="/"><img src="https://app.getsellhop.com/demo/sellhop/logo_light.png" alt="SellHop"></a>
+  <div class="links">
+    <a class="hide" href="/features">Features</a>
+    <a class="hide" href="/demos">Demos</a>
+    <a class="hide" href="/pricing">Pricing</a>
+    <a class="hide" href="/support">Support</a>
+    <a class="si" href="https://app.getsellhop.com/login">Sign in</a><details class="mnu"><summary>Menu</summary><div><a href="/features">Features</a><a href="/demos">Demos</a><a href="/pricing">Pricing</a><a href="/support">Support</a><a href="https://app.getsellhop.com/login">Sign in</a></div></details>
+    <a class="btn" href="/notify">Get notified</a>
+  </div>
+</div></nav>
+<header class="fxhero"><div class="wrap fxw"><h1>See what SellHop does, page by page</h1>
+<p>These are real SellHop pages with a sample store's numbers in them. Pick a job, then a feature. Each one opens in the sample store, so you can click around before you sign up.</p>
+<div class="ctas"><a class="btn" href="https://app.getsellhop.com/app?demo=tour" target="_blank" rel="noopener">Open the sample store</a><a class="btn ghost" href="/pricing">See plans and pricing</a></div></div></header>
+<div class="fxjump"><div class="wrap fxw"><a href="#money">Profit</a><a href="#source">Sourcing</a><a href="#stock">Buying and pricing</a><a href="#recover">Reimbursements</a><a href="#protect">Account safety</a><a href="#grow">Ads and brands</a><a href="#ask">Ask your AI</a></div></div>
+<section class="fxs" id="money"><div class="wrap fxw"><h2>Know what you really made</h2><p class="ln">Profit built from Amazon&#x27;s own transactions and your real costs, then checked against what Amazon paid you.</p><div class="fx">
+<details name="fx-money" open><summary>Dashboard<i>Launch</i></summary><div class="tx"><p>Today, yesterday and any period: sales, fees, ads, cost and net profit. Switch between True profit and As charged, and save the views you use.</p><a href="https://app.getsellhop.com/app?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/dashboard.webp" alt="Dashboard with today&#x27;s and yesterday&#x27;s sales, fees, ad cost and net profit" width="1495" height="1050" loading="eager"></div></details>
+<details name="fx-money"><summary>Profit and loss<i>Launch</i></summary><div class="tx"><p>Where every dollar of sales went, month by month. The payout check compares the result with Amazon's deposits. Download it for your bookkeeper.</p><a href="https://app.getsellhop.com/app/reports?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/profit.webp" alt="Profit and loss as a waterfall from sales to net profit, with months below" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-money"><summary>Two ways to read profit<i>Launch</i></summary><div class="tx"><p>One switch at the top of the Dashboard and the P&amp;L. The total comes out the same over time; the months look different.</p><a href="https://app.getsellhop.com/app?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic say"><h3>True profit or As charged</h3><p>Say prep and shipping for a big shipment cost $90 in November, and most of it sells in December:</p><ul><li>True profit puts the $90 on the units that sold. Use it to set prices, judge ads and decide what to reorder.</li><li>As charged puts the $90 in November, when you were billed. Use it to match your bank and plan cash.</li></ul></div></details>
+<details name="fx-money"><summary>Orders<i>Launch</i></summary><div class="tx"><p>Every order as it comes in, with the photo, the price, Amazon's fees, your cost and what you made on it.</p><a href="https://app.getsellhop.com/app/ops/orders?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/orders.webp" alt="Order list with product photos and profit on each order" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-money"><summary>Cash flow<i>Operate</i></summary><div class="tx"><p>Your bank balance week by week for six months, and a straight answer to "Can I afford this order?"</p><a href="https://app.getsellhop.com/app/ops/cashflow?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/cashflow.webp" alt="Six months of weekly bank balances with the tightest week marked" width="1054" height="737" loading="lazy"></div></details>
+<details name="fx-money"><summary>Cash back<i>Operate</i></summary><div class="tx"><p>Card and shopping portal cash back on your purchases: what came in, what's pending and what's late.</p><a href="https://app.getsellhop.com/app/ops/cashback?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/cashback.webp" alt="Cash back received, pending and overdue, with a chart by month" width="1495" height="1050" loading="lazy"></div></details>
+</div></div></section>
+<section class="fxs" id="source"><div class="wrap fxw"><h2>Find products worth buying</h2><p class="ln">Each one is checked for the same things: can you sell it, what do you make, and how fast does it move.</p><div class="fx">
+<details name="fx-source" open><summary>Chrome extension<i>Launch</i></summary><div class="tx"><p>Open it on Amazon or on a supplier's own site. It finds the matching listing, warns you when the size or pack is different, and shows the most you should pay. Unlimited sourcing profiles are included, and it can write the full sourcing question for Claude or ChatGPT.</p></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/extension-supplier.webp" alt="The SellHop extension open on a supplier&#x27;s page, with matching Amazon listings and the most to pay for each" width="1280" height="800" loading="lazy"></div></details>
+<details name="fx-source"><summary>AI lead hunting<i>Operate</i></summary><div class="tx"><p>Ask for leads from the stores you buy at. It follows a buying method built from years of sourcing, not a search button, and gives each product a verdict with the reason.</p><small>Runs in your own Claude or ChatGPT</small></div><div class="pic say"><h3>What it checks on every product</h3><p>Then it says buy, test, wait or leave it, with the most you can pay:</p><ul><li>Same product, size and pack count</li><li>Safe to join: restrictions, IP complaints, generic brands</li><li>Its own sales, not the whole family&#x27;s</li><li>The usual price and the 90-day low</li><li>Room for you: Buy Box share and stock ahead</li><li>A real source: the brand, a distributor or the store itself</li></ul><p>Checking a product you already found is on every plan.</p></div></details>
+<details name="fx-source"><summary>Supplier price sheets<i>Launch</i></summary><div class="tx"><p>Upload a supplier's list. SellHop finds each product on Amazon, grades it, and shows the most you can pay, including which ones to ask a lower price on.</p><a href="https://app.getsellhop.com/app/price-sheets?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/sheet.webp" alt="A supplier price list graded line by line with profit, ROI and most you can pay" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-source"><summary>ASIN lookup<i>Launch</i></summary><div class="tx"><p>One product on one page: whether you can sell it, warnings, sellers, price and rank history, and a profit calculator with your own costs.</p><a href="https://app.getsellhop.com/app/ops/lookup?asin=B0PINE0033&demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/lookup.webp" alt="One product with its restrictions, price history and profit calculator" width="1054" height="737" loading="lazy"></div></details>
+<details name="fx-source"><summary>AI Sourcing<i>Launch</i></summary><div class="tx"><p>A ranked list to research today, from sellers you watch, brands you can newly sell and brands that already do well for you.</p><a href="https://app.getsellhop.com/app/ops/opportunities?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/aisourcing.webp" alt="Ranked product picks with verdict, maximum cost, sellers and monthly sales" width="1495" height="1049" loading="lazy"></div></details>
+<details name="fx-source"><summary>Storefront tracking<i>Launch</i></summary><div class="tx"><p>Follow other sellers and see what they added, restocked or dropped since yesterday.</p><a href="https://app.getsellhop.com/app/ops/storefronts?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/storefronts.webp" alt="Watched sellers with new, restocked and dropped products" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-source"><summary>Restriction checks<i>Launch</i></summary><div class="tx"><p>Paste a list of products, or check whole brands, and see what you can sell, what needs approval and what's gated.</p><a href="https://app.getsellhop.com/app/ops/brandsasins?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/brands.webp" alt="Brands listed as sellable, needs approval or gated" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-source"><summary>Leads<i>Launch</i></summary><div class="tx"><p>Every product you or your VA found, with supplier offers, the profit math, notes and who added it.</p><a href="https://app.getsellhop.com/app/ops/leads?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/lead.webp" alt="A lead with two supplier offers, notes and its profit worked out" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-source"><summary>Brand and market research<i>Operate</i></summary><div class="tx"><p>Brands scored for whether they're worth pitching, with the reasons. Needs your own SmartScout Business plan.</p><small>Runs in your own Claude or ChatGPT</small><a href="https://app.getsellhop.com/app/research?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/pipeline.webp" alt="Brands scored for fit, with the reason for each score" width="1495" height="1050" loading="lazy"></div></details>
+</div></div></section>
+<section class="fxs" id="stock"><div class="wrap fxw"><h2>Buy, stock and price</h2><p class="ln">From the order to the shelf: what to buy, what it really cost, where each unit is and what to charge.</p><div class="fx">
+<details name="fx-stock" open><summary>Reorder<i>Operate</i></summary><div class="tx"><p>One order per supplier: how many, by when and what it costs, from how fast each product sells while it's in stock.</p><a href="https://app.getsellhop.com/app/ops/purchasing?view=reorder&demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/reorder.webp" alt="A supplier order with units, days of stock left and cost per line" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-stock"><summary>Purchases and your three costs<i>Operate</i></summary><div class="tx"><p>Each lot keeps the invoice cost (for claims), the landed cost with freight (for your books) and the all-in cost with prep and payment fees (for profit).</p><a href="https://app.getsellhop.com/app/ops/purchasing?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/purchases.webp" alt="Purchase orders with units received, landed cost and cash back" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-stock"><summary>Stock<i>Operate</i></summary><div class="tx"><p>Every unit you own and where it is: sellable at Amazon, on the way, at prep, at home or still with the supplier.</p><a href="https://app.getsellhop.com/app/ops/purchasing?view=stock&demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/stock.webp" alt="Stock by location with what it cost and what it sells for" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-stock"><summary>Shipments to Amazon<i>Operate</i></summary><div class="tx"><p>What you sent, what Amazon counted and what's missing, shipment by shipment.</p><a href="https://app.getsellhop.com/app/ops/shipments?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/shipments.webp" alt="Shipments with units sent, received and missing" width="1054" height="737" loading="lazy"></div></details>
+<details name="fx-stock"><summary>Catalog and suppliers<i>Operate</i></summary><div class="tx"><p>Every product you sell with its saved cost, profit, stock and buying history.</p><a href="https://app.getsellhop.com/catalog?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/catalog.webp" alt="Product catalog with cost, profit, ROI and days of cover" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-stock"><summary>Hold or sell<i>Operate</i></summary><div class="tx"><p>Stock that's under break-even, with the reason to hold it, sell it now or remove it.</p><a href="https://app.getsellhop.com/app/ops/holdsell?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/holdsell.webp" alt="Products under break-even with a sell or hold recommendation and the reason" width="1054" height="737" loading="lazy"></div></details>
+<details name="fx-stock"><summary>AI-guided repricer<i>Operate</i></summary><div class="tx"><p>Prices move with the competition and stop at the floor set from your landed cost. You pick the products and the strategy, and every change is logged with its reason.</p></div><div class="pic say"><h3>How your floor is set</h3><p>The highest of these three wins, so a price can&#x27;t go under it:</p><ul><li>Your minimum ROI</li><li>Your minimum profit per unit</li><li>Your minimum price</li></ul><p>Worked out from the landed cost of the units you actually hold. The repricer stays off until you switch it on.</p></div></details>
+</div></div></section>
+<section class="fxs" id="recover"><div class="wrap fxw"><h2>Get back what Amazon owes you</h2><p class="ln">The audit finds the units, writes the case and follows it until you&#x27;re paid. You keep all of it.</p><div class="fx">
+<details name="fx-recover" open><summary>Recovery dashboard<i>Operate</i></summary><div class="tx"><p>What came back, what's still open and what was lost because nobody filed, on one page.</p><a href="https://app.getsellhop.com/app/recovery?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/recovery.webp" alt="Money recovered, open claims and money lost, on one dashboard" width="1500" height="919" loading="lazy"></div></details>
+<details name="fx-recover"><summary>Cases ready to file<i>Operate</i></summary><div class="tx"><p>The steps, the text to paste, every ID Amazon asks for and the proof to attach. When Amazon says no, the next reply is written on the same case.</p><a href="https://app.getsellhop.com/app/recovery?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/case.webp" alt="A case with numbered steps, IDs and the text to copy into Seller Central" width="1500" height="919" loading="lazy"></div></details>
+<details name="fx-recover"><summary>MYSC cost corrections<i>Operate</i></summary><div class="tx"><p>Amazon pays for lost units at its own estimate of your cost. This finds the ones set too low and builds the proof to raise them.</p><a href="https://app.getsellhop.com/app/mysc?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/mysc.webp" alt="Products where Amazon&#x27;s value is below what you paid, with the next step" width="1495" height="1050" loading="lazy"></div></details>
+</div></div></section>
+<section class="fxs" id="protect"><div class="wrap fxw"><h2>Protect the account</h2><p class="ln">Help for the days a brand is gated, a complaint lands or a supplier looks too good.</p><div class="fx">
+<details name="fx-protect" open><summary>Ungating<i>Launch</i></summary><div class="tx"><p>The cheapest route into a gated brand, your supplier and invoice checked, and the application packet built for you to submit.</p><small>Runs in your own Claude or ChatGPT</small><a href="https://app.getsellhop.com/app/ungating?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/ungating.webp" alt="Ungating cases with status, Amazon&#x27;s requirement and what was spent" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-protect"><summary>Account health<i>Launch</i></summary><div class="tx"><p>Checked every night in each marketplace. When a notice comes in, SellHop explains it and writes the appeal with its evidence.</p><small>Runs in your own Claude or ChatGPT</small><a href="https://app.getsellhop.com/app/health?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/health.webp" alt="Account health measures against Amazon&#x27;s targets, by marketplace" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-protect"><summary>Supplier check<i>Launch</i></summary><div class="tx"><p>Eight checks on a supplier before you send money, from the email address to the business registration.</p><small>Runs in your own Claude or ChatGPT</small><a href="https://app.getsellhop.com/demo/supplier-check/index.html" target="_blank" rel="noopener">Open a finished example</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/supplier.webp" alt="What a supplier check looks at, with three real examples" width="1500" height="870" loading="lazy"></div></details>
+<details name="fx-protect"><summary>Alerts<i>Every plan</i></summary><div class="tx"><p>One list of what needs you: stock running out, a shipment closed short, a new seller on your brand, an answered case.</p><a href="https://app.getsellhop.com/app/alerts?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/alerts.webp" alt="Alerts grouped into needs you now and keep an eye on" width="1495" height="1050" loading="lazy"></div></details>
+</div></div></section>
+<section class="fxs" id="grow"><div class="wrap fxw"><h2>Grow brands and ads</h2><p class="ln">Ads judged on profit, listings built from evidence, and what you need to win a brand.</p><div class="fx">
+<details name="fx-grow" open><summary>Ad review<i>Scale</i></summary><div class="tx"><p>Every bid and search term change with its reason, judged against that product's break-even. Edit any of them, then download the upload file and an undo file.</p><a href="https://app.getsellhop.com/app/ads/review/changes?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/adchanges.webp" alt="Suggested bid changes with the old bid, new bid and the reason" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-grow"><summary>Ads coach<i>Scale</i></summary><div class="tx"><p>Your ads in plain words: whether they make money after product cost and fees, what's working, and what to leave alone.</p><a href="https://app.getsellhop.com/app/ads/coach?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/coach.webp" alt="Ad results in plain words with spend, sales, break-even and ad profit" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-grow"><summary>Listings and A+<i>Scale</i></summary><div class="tx"><p>Title, bullets, description and search terms, rebuilt from what shoppers search and ready to paste.</p><small>Runs in your own Claude or ChatGPT</small><a href="https://app.getsellhop.com/demo/listing-export/index.html" target="_blank" rel="noopener">Open a finished example</a></div><div class="pic say"><h3>What you get for each listing</h3><p>Every field Amazon asks for, in the order you paste it:</p><ul><li>A copy button and a length check on each field</li><li>The reason for each change</li><li>Claims checked against the maker&#x27;s own documents</li><li>Gallery, Basic A+ and seamless A+ plans to match</li></ul></div></details>
+<details name="fx-grow"><summary>Creative Studio<i>Scale</i></summary><div class="tx"><p>Gallery images, A+ pages and main image tests made from photos of your real product.</p><a href="https://app.getsellhop.com/app/studio?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/studio.webp" alt="Products in the Creative Studio" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-grow"><summary>CRM<i>Launch</i></summary><div class="tx"><p>Every brand, supplier and contact from first email to signed account: where it stands, who owns it and what to do next. Late follow-ups are marked.</p><a href="https://app.getsellhop.com/app/ops/relationships?demo=tour" target="_blank" rel="noopener">Open it in the sample store</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/crm.webp" alt="Brand and supplier accounts with status and next follow-up" width="1495" height="1050" loading="lazy"></div></details>
+<details name="fx-grow"><summary>Brand kit<i>Launch</i></summary><div class="tx"><p>A website, a logo and a pitch deck, so a brand can see who it would be working with.</p><small>Runs in your own Claude or ChatGPT</small><a href="https://app.getsellhop.com/demo/brand-site/harbor.html" target="_blank" rel="noopener">Open a finished example</a></div><div class="pic"><img src="https://cdn.jsdelivr.net/gh/SellHop/sellhop-website@9c835fd585736f8fc711c313f279400e7a70ca6b/assets/features/brandsite.webp" alt="A sample distributor website made with SellHop" width="1500" height="846" loading="lazy"></div></details>
+</div></div></section>
+<section class="fxask" id="ask"><div class="wrap fxw"><h2>Or ask for it in Claude or ChatGPT and come back to finished work</h2><p class="ln">Connect SellHop to Claude or ChatGPT and ask about your store the way you'd ask a teammate. The same work can run on a schedule, before you log in.</p><dl><div class="q"><dt>What does Amazon owe me, and what should I file today?</dt><dd>Up to 18 months of reports audited, with every case written.</dd></div><div class="q"><dt>What do I need to reorder this week?</dt><dd>Quantities, order-by dates and the cash you need.</dd></div><div class="q"><dt>Why did my 2-pack&#x27;s sales drop last week?</dt><dd>Traffic, conversion and price pulled apart, with the cause named.</dd></div><div class="q"><dt>Which search terms are wasting ad spend?</dt><dd>Terms to cut and terms to raise, judged on each product&#x27;s break-even.</dd></div><div class="q"><dt>Can I get approved to sell this brand?</dt><dd>Supplier checked, invoice reviewed and the packet built.</dd></div><div class="q"><dt>What was my real profit last month?</dt><dd>Fees, ads, cost of goods and write-offs, by product.</dd></div></dl><p class="nt">Features marked "Runs in your own Claude or ChatGPT" need a paid Claude or ChatGPT plan, which isn't included in the SellHop price. Nothing is sent, filed, bought or changed on Amazon without you.</p></div></section>
+<section class="fxend"><div class="wrap"><h2>Click through it yourself</h2><p>The sample store has every page above, filled with made-up products and numbers.</p><div class="ctas"><a class="btn" href="https://app.getsellhop.com/app?demo=tour" target="_blank" rel="noopener">Open the sample store</a><a class="btn ghost" href="/pricing">Compare plans</a></div></div></section>
+<footer><div class="wrap">
+  <img src="https://app.getsellhop.com/demo/sellhop/logo_dark.png" alt="SellHop">
+  <div class="fl"><a href="/features">Features</a><a href="/pricing">Pricing</a><a href="/support">Support</a><a href="/security">Security</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+  <div>© 2026 SellHop · Quickmitts LLC is the registered Amazon SP-API developer for SellHop. Billing and Amazon Ads services are handled by Miller Market LLC. · <a href="mailto:team@getsellhop.com">team@getsellhop.com</a> · Not affiliated with Amazon</div>
+</div></footer>
+</div>
+<script>
+(function(){
+  var URL_='';
+  document.querySelectorAll('form[data-signup]').forEach(function(f){
+    var box=f.closest('section'); if(!URL_){ if(box) box.style.display='none'; return; }
+    f.addEventListener('submit',function(e){
+      e.preventDefault(); var em=f.querySelector('input').value.trim(); if(!em) return;
+      var btn=f.querySelector('button'); btn.disabled=true;
+      var ok=f.parentNode.querySelector('.ok');
+      var send=function(n){ return fetch(URL_,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,tag:f.dataset.signup,page:location.pathname})})
+        .then(function(r){ if(!r.ok) throw 0; }).catch(function(){ if(n>0) return new Promise(function(r){setTimeout(r,3000)}).then(function(){return send(n-1)}); throw 0; }); };
+      send(2).then(function(){ f.style.display='none'; ok.style.display='block'; },
+        function(){ btn.disabled=false; ok.style.display='block'; ok.style.color='#0F766E';
+          ok.innerHTML='That didn\'t go through. Please email <a href="mailto:team@getsellhop.com">team@getsellhop.com</a> and we\'ll add you.'; });
+    });
+  });
+})();
+</script>
+
+<script id="fx">(function(){var d=document,wide=matchMedia('(min-width:961px)');
+d.querySelectorAll('.sh .fx').forEach(function(f){var all=[].slice.call(f.querySelectorAll('details'));
+ function size(){if(!wide.matches){f.style.removeProperty('--h');return}var p=f.querySelector('details[open] .pic');if(p)f.style.setProperty('--h',Math.max(p.offsetHeight,360)+'px')}
+ all.forEach(function(x){x.querySelector('summary').addEventListener('click',function(e){if(x.open&&wide.matches){e.preventDefault();return}all.forEach(function(y){if(y!==x)y.open=false})});x.addEventListener('toggle',size);var i=x.querySelector('img');if(i)i.addEventListener('load',size)});
+ size();addEventListener('resize',size)});
+var links=[].slice.call(d.querySelectorAll('.sh .fxjump a'));if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){var on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);if(on){var b=a.parentElement;b.scrollLeft=a.offsetLeft-b.offsetLeft-24}})})},{rootMargin:'-30% 0px -60% 0px'});d.querySelectorAll('.sh .fxs,.sh .fxask').forEach(function(s){o.observe(s)})}
+})();</script>
