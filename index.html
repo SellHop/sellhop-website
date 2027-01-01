@@ -46,6 +46,16 @@
 .sh .hero h1 span{display:block;color:var(--ui)}
 .sh .hero p.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:640px;margin:0 auto 32px;position:relative}
 .sh .hero .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
+.sh .live{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:0;max-width:860px;margin:34px auto 0;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(12,35,72,.07)}
+.sh .live[hidden]{display:none}
+.sh .live div{padding:24px 18px}
+.sh .live div+div{border-left:1px solid var(--line)}
+.sh .live b{display:block;font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,38px);letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums}
+.sh .live div:first-child b{color:var(--ui)}
+.sh .live small{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
+.sh .live-note{position:relative;margin-top:10px;font-size:13px;color:var(--muted)}
+.sh .live-note[hidden]{display:none}
+@media(max-width:640px){.sh .live{grid-template-columns:1fr}.sh .live div+div{border-left:0;border-top:1px solid var(--line)}.sh .live div{padding:16px}}
 .sh .hero .fine{margin-top:16px;font-size:14px;color:var(--muted);position:relative}
 /* app mock */
 .sh .mock{margin:56px auto 0;max-width:980px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -30px rgba(12,35,72,.35);display:grid;grid-template-columns:190px 1fr;overflow:hidden;text-align:left;position:relative}
@@ -278,6 +288,13 @@
   <p class="lead">For Amazon sellers, from first products to established brands. SellHop connects your Amazon data once and runs sourcing, profit, restock, repricing, reimbursements, ungating, account health, listings and ads from one place. You approve everything before it goes out.</p>
   <div class="ctas"><a class="btn" href="#plans">See plans and pricing</a><a class="btn ghost" href="https://app.getsellhop.com/app?demo=tour&amp;stop=1" target="_blank" rel="noopener">Take the guided tour</a><a class="btn ghost" href="#calc">What Amazon owes you</a><a class="btn ghost" href="#how">How it works</a></div>
   <div class="fine">Never logs into Seller Central · You keep everything Amazon pays back · From $79 a month</div>
+
+  <div class="live" id="live" hidden>
+    <div><b data-live="found_to_date" data-kind="usd">$0.00</b><small>found in sellers' Amazon records</small></div>
+    <div><b data-live="recovered_total" data-kind="usd">$0.00</b><small>paid back by Amazon so far</small></div>
+    <div><b data-live="rate" data-kind="pct">0%</b><small>of finished claims won</small></div>
+  </div>
+  <div class="live-note" id="livenote" hidden>Live totals across SellHop sellers, updated as Amazon pays. Sellers keep all of it.</div>
 
   <div class="mock" aria-hidden="true">
     <div class="side">
@@ -543,5 +560,19 @@
 </script>
 
 <script>/* member bar: a day after someone came from a member page */(function(){try{var here=location.pathname.replace(/\/$/,''),q=(location.search.match(/[?&]m=(ecg|academy)(&|$)/)||[])[1]||(here==='/ecg'?'ecg':'');if(q)localStorage.setItem('sh_member',q+'|'+Date.now());var s=(localStorage.getItem('sh_member')||'').split('|');if(!/^(ecg|academy)$/.test(s[0])||Date.now()-Number(s[1])>864e5||here==='/ecg')return;var j='https://app.getsellhop.com/join/'+s[0],w=s[0]==='ecg'?['ECG member?','See your member offer']:['Academy member?','See your member price'];if(s[0]==='academy')document.querySelectorAll('a[data-plan]').forEach(function(a){a.removeAttribute('data-plan');a.href=j});var r=document.querySelector('.sh');if(!r||r.querySelector('.mbar'))return;var b=document.createElement('div');b.className='mbar';b.style.cssText='background:#09182E;color:#fff;text-align:center;padding:10px 16px;font-size:15px;line-height:1.4';b.innerHTML=w[0]+' <a style="color:#5EEAD4;font-weight:700;text-decoration:underline" href="'+j+'">'+w[1]+'</a>';r.insertBefore(b,r.firstChild)}catch(e){}})();</script>
+<script>/* live totals: counts up to the figures the app publishes; stays hidden when they can't be read */
+(function(){var box=document.getElementById('live');if(!box||!window.fetch)return;
+fetch('https://app.getsellhop.com/stats/community').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  var rate=((d.success||{}).in_window||{}).rate,v={found_to_date:d.found_to_date,recovered_total:d.recovered_total,rate:rate};
+  if(!(v.found_to_date>0)||!(v.recovered_total>0))return;
+  var els=[].slice.call(box.querySelectorAll('[data-live]')),usd=function(x){return '$'+x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})};
+  els.forEach(function(e){if(!(v[e.dataset.live]>0))e.parentNode.style.display='none'});
+  var show=function(t){els.forEach(function(e){var x=v[e.dataset.live]||0;e.textContent=e.dataset.kind==='pct'?Math.round(x*100*t)+'%':usd(x*t)})};
+  box.hidden=false;document.getElementById('livenote').hidden=false;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){show(1);return}
+  var t0=null,ms=1800,step=function(ts){if(t0===null)t0=ts;var p=Math.min(1,(ts-t0)/ms);show(1-Math.pow(1-p,3));if(p<1)requestAnimationFrame(step)};
+  show(0);requestAnimationFrame(step);
+}).catch(function(){});})();
+</script>
 </body>
 </html>
