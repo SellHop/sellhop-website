@@ -52,6 +52,7 @@
 .sh .live div+div{border-left:1px solid var(--line)}
 .sh .live b{display:block;font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,38px);letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums}
 .sh .live div:first-child b{color:var(--ui)}
+.sh .live .lost b{color:#B4412B}
 .sh .live small{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
 .sh .live-note{position:relative;margin-top:10px;font-size:13px;color:var(--muted)}
 .sh .live-note[hidden]{display:none}
@@ -290,11 +291,11 @@
   <div class="fine">Never logs into Seller Central · You keep everything Amazon pays back · From $79 a month</div>
 
   <div class="live" id="live" hidden>
-    <div><b data-live="found_to_date" data-kind="usd">$0.00</b><small>found in sellers' Amazon records</small></div>
-    <div><b data-live="recovered_total" data-kind="usd">$0.00</b><small>paid back by Amazon so far</small></div>
-    <div><b data-live="rate" data-kind="pct">0%</b><small>of finished claims won</small></div>
+    <div><b data-live="found_to_date">$0.00</b><small>found by SellHop in sellers' Amazon records</small></div>
+    <div><b data-live="recovered_total">$0.00</b><small>paid back by Amazon so far</small></div>
+    <div class="lost"><b data-live="lost_to_date">$0.00</b><small>lost for good before SellHop: nobody filed in time</small></div>
   </div>
-  <div class="live-note" id="livenote" hidden>Live totals across SellHop sellers, updated as Amazon pays. Sellers keep all of it.</div>
+  <div class="live-note" id="livenote" hidden>Live totals across SellHop sellers. They move as Amazon pays. Sellers keep all of it.</div>
 
   <div class="mock" aria-hidden="true">
     <div class="side">
@@ -560,19 +561,20 @@
 </script>
 
 <script>/* member bar: a day after someone came from a member page */(function(){try{var here=location.pathname.replace(/\/$/,''),q=(location.search.match(/[?&]m=(ecg|academy)(&|$)/)||[])[1]||(here==='/ecg'?'ecg':'');if(q)localStorage.setItem('sh_member',q+'|'+Date.now());var s=(localStorage.getItem('sh_member')||'').split('|');if(!/^(ecg|academy)$/.test(s[0])||Date.now()-Number(s[1])>864e5||here==='/ecg')return;var j='https://app.getsellhop.com/join/'+s[0],w=s[0]==='ecg'?['ECG member?','See your member offer']:['Academy member?','See your member price'];if(s[0]==='academy')document.querySelectorAll('a[data-plan]').forEach(function(a){a.removeAttribute('data-plan');a.href=j});var r=document.querySelector('.sh');if(!r||r.querySelector('.mbar'))return;var b=document.createElement('div');b.className='mbar';b.style.cssText='background:#09182E;color:#fff;text-align:center;padding:10px 16px;font-size:15px;line-height:1.4';b.innerHTML=w[0]+' <a style="color:#5EEAD4;font-weight:700;text-decoration:underline" href="'+j+'">'+w[1]+'</a>';r.insertBefore(b,r.firstChild)}catch(e){}})();</script>
-<script>/* live totals: counts up to the figures the app publishes; stays hidden when they can't be read */
+<script>/* live totals: counts up to the figures the app publishes, and again whenever they move; stays hidden when they can't be read */
 (function(){var box=document.getElementById('live');if(!box||!window.fetch)return;
-fetch('https://app.getsellhop.com/stats/community').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
-  var rate=((d.success||{}).in_window||{}).rate,v={found_to_date:d.found_to_date,recovered_total:d.recovered_total,rate:rate};
-  if(!(v.found_to_date>0)||!(v.recovered_total>0))return;
-  var els=[].slice.call(box.querySelectorAll('[data-live]')),usd=function(x){return '$'+x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})};
-  els.forEach(function(e){if(!(v[e.dataset.live]>0))e.parentNode.style.display='none'});
-  var show=function(t){els.forEach(function(e){var x=v[e.dataset.live]||0;e.textContent=e.dataset.kind==='pct'?Math.round(x*100*t)+'%':usd(x*t)})};
-  box.hidden=false;document.getElementById('livenote').hidden=false;
-  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){show(1);return}
-  var t0=null,ms=1800,step=function(ts){if(t0===null)t0=ts;var p=Math.min(1,(ts-t0)/ms);show(1-Math.pow(1-p,3));if(p<1)requestAnimationFrame(step)};
-  show(0);requestAnimationFrame(step);
-}).catch(function(){});})();
+var els=[].slice.call(box.querySelectorAll('[data-live]')),now={},calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var usd=function(x){return '$'+x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})};
+var run=function(to){var from={},t0=null,ms=1800;els.forEach(function(e){var k=e.dataset.live;from[k]=now[k]||0});
+  var show=function(t){els.forEach(function(e){var k=e.dataset.live;now[k]=from[k]+((to[k]||0)-from[k])*t;e.textContent=usd(now[k])})};
+  if(calm){show(1);return}
+  var step=function(ts){if(t0===null)t0=ts;var p=Math.min(1,(ts-t0)/ms);show(1-Math.pow(1-p,3));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+var read=function(){fetch('https://app.getsellhop.com/stats/community',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  if(!(d.found_to_date>0)||!(d.recovered_total>0))return;
+  var moved=false;els.forEach(function(e){var k=e.dataset.live;if(!(d[k]>0)){e.parentNode.style.display='none'}else if(Math.abs((now[k]||0)-d[k])>=0.005)moved=true});
+  box.hidden=false;document.getElementById('livenote').hidden=false;if(moved)run(d);
+}).catch(function(){})};
+read();setInterval(function(){if(!document.hidden)read()},60000);})();
 </script>
 </body>
 </html>
