@@ -35,7 +35,7 @@
 /* nav */
 .sh nav{position:sticky;top:0;z-index:20;background:rgba(240,253,250,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .sh nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.sh nav img{height:30px;display:block}
+.sh nav img{height:43px;display:block}
 .sh nav .links{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500;color:var(--muted);white-space:nowrap}
 .sh nav .links a:hover{color:var(--ink)}
 .sh nav .btn{padding:10px 18px;font-size:14px}
@@ -138,7 +138,7 @@
 .sh .close img.m{height:86px;margin-bottom:22px}
 .sh footer{background:var(--night);color:#8D9BB3;border-top:1px solid rgba(183,196,216,.14);padding:30px 0;font-size:14px}
 .sh footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.sh footer img{height:24px}
+.sh footer img{height:43px}
 .sh footer .fl{display:flex;flex-wrap:wrap;gap:10px 22px}
 .sh footer a:hover{color:#fff}
 /* stats */
@@ -268,14 +268,14 @@
     <a class="hide" href="pricing">Pricing</a>
     <a class="hide" href="support">Support</a>
     <a href="https://app.getsellhop.com/login">Sign in</a>
-    <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
+    <a class="btn" href="pricing">Get started</a>
   </div>
 </div></nav>
 
 <header class="phead"><div class="wrap">
   <div class="eyebrow">Pricing</div>
   <h1>One plan instead of <span>a stack of tools</span></h1>
-  <p>Each plan includes everything in the one before it. Opening soon; plans can't be bought yet.</p>
+  <p>Each plan includes everything in the one before it. Pay monthly, or yearly with two months free.</p>
   <div class="toggle" id="bill"><button class="on" data-b="m">Monthly</button><button data-b="y">Yearly: 2 months free</button></div>
 </div></header>
 <section style="padding-top:30px"><div class="wrap">
@@ -284,19 +284,19 @@
       <h3>Launch</h3><p class="who">For sellers getting their first products live.</p>
       <div class="price">$79<small> / month</small></div><div class="yr">or $790 a year</div>
       <ul><li>Profit dashboard and P&amp;L</li><li>Scanner, ASIN lookup and supplier price sheets</li><li>Storefront tracking, AI Sourcing and leads</li><li>Ungating help and supplier check</li><li>Account health</li><li>Brand website, logo and pitch kit</li></ul>
-      <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
+      <a class="btn" data-plan href="https://app.getsellhop.com/checkout/launch?interval=month">Start with Launch</a>
     </div>
     <div class="plan pop"><span class="badge">MOST POPULAR</span>
       <h3>Operate</h3><p class="who">For sellers running a store that needs managing.</p>
       <div class="price">$149<small> / month</small></div><div class="yr">or $1,490 a year</div>
       <ul><li class="all">Everything in Launch</li><li>Purchasing and restock planning</li><li>Repricer</li><li>Cash flow and inventory reports</li><li>Reimbursement audits and MYSC</li><li>SmartScout research</li></ul>
-      <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
+      <a class="btn" data-plan href="https://app.getsellhop.com/checkout/operate?interval=month">Start with Operate</a>
     </div>
     <div class="plan">
       <h3>Scale</h3><p class="who">For sellers growing brands and ad spend.</p>
       <div class="price">$199<small> / month</small></div><div class="yr">or $1,990 a year</div>
       <ul><li class="all">Everything in Operate</li><li>Ads management</li><li>Listings and A+ content</li><li>Creative Studio images</li><li>Keyword and market research</li><li>Brand defense</li></ul>
-      <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
+      <a class="btn" data-plan href="https://app.getsellhop.com/checkout/scale?interval=month">Start with Scale</a>
     </div>
   </div>
   <p class="plannote">Prices in US dollars. Change plans or cancel from your account at any time.</p></div></section>
@@ -338,7 +338,7 @@
 <footer><div class="wrap">
   <img src="assets/logo_dark.png" alt="SellHop">
   <div class="fl"><a href="features">Features</a><a href="pricing">Pricing</a><a href="support">Support</a><a href="security">Security</a><a href="privacy">Privacy</a><a href="terms">Terms</a><a href="https://app.getsellhop.com/partners">Partners</a></div>
-  <div>© 2026 SellHop · Quickmitts LLC is the registered Amazon SP-API developer for SellHop. Billing and Amazon Ads services are handled by Miller Market LLC. · <a href="mailto:team@getsellhop.com">team@getsellhop.com</a> · Not affiliated with Amazon</div>
+  <div>© 2027 SellHop · Quickmitts LLC is the registered Amazon SP-API developer for SellHop. Billing and Amazon Ads services are handled by Miller Market LLC. · <a href="mailto:team@getsellhop.com">team@getsellhop.com</a> · Not affiliated with Amazon</div>
 </div></footer>
 </div>
 <script>
@@ -367,8 +367,10 @@
     if(e.target.tagName!=='BUTTON')return; this.querySelectorAll('button').forEach(function(b){b.classList.remove('on')}); e.target.classList.add('on');
     var y=e.target.dataset.b==='y';
     cards.forEach(function(p){var m=p.dataset.m,yr=p.nextElementSibling; if(!yr.dataset.t)yr.dataset.t=yr.textContent; p.firstChild.nodeValue=y?M[m]:m; p.querySelector('small').textContent=y?' / year':' / month'; yr.textContent=y?'Two months free':yr.dataset.t;});
+    document.querySelectorAll('a[data-plan]').forEach(function(a){a.href=a.href.replace(/interval=\w+/,'interval='+(y?'year':'month'));});
   });
 })();
 </script>
+<script>/* member bar: a day after someone came from a member page */(function(){try{var here=location.pathname.replace(/\/$/,''),q=(location.search.match(/[?&]m=(ecg|academy)(&|$)/)||[])[1]||(here==='/ecg'?'ecg':'');if(q)localStorage.setItem('sh_member',q+'|'+Date.now());var s=(localStorage.getItem('sh_member')||'').split('|');if(!/^(ecg|academy)$/.test(s[0])||Date.now()-Number(s[1])>864e5||here==='/ecg')return;var j='https://app.getsellhop.com/join/'+s[0],w=s[0]==='ecg'?['ECG member?','See your member offer']:['Academy member?','See your member price'];if(s[0]==='academy')document.querySelectorAll('a[data-plan]').forEach(function(a){a.removeAttribute('data-plan');a.href=j});var r=document.querySelector('.sh');if(!r||r.querySelector('.mbar'))return;var b=document.createElement('div');b.className='mbar';b.style.cssText='background:#09182E;color:#fff;text-align:center;padding:10px 16px;font-size:15px;line-height:1.4';b.innerHTML=w[0]+' <a style="color:#5EEAD4;font-weight:700;text-decoration:underline" href="'+j+'">'+w[1]+'</a>';r.insertBefore(b,r.firstChild)}catch(e){}})();</script>
 </body>
 </html>

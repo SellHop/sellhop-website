@@ -35,7 +35,7 @@
 /* nav */
 .sh nav{position:sticky;top:0;z-index:20;background:rgba(240,253,250,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .sh nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.sh nav img{height:30px;display:block}
+.sh nav img{height:43px;display:block}
 .sh nav .links{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500;color:var(--muted);white-space:nowrap}
 .sh nav .links a:hover{color:var(--ink)}
 .sh nav .btn{padding:10px 18px;font-size:14px}
@@ -138,7 +138,7 @@
 .sh .close img.m{height:86px;margin-bottom:22px}
 .sh footer{background:var(--night);color:#8D9BB3;border-top:1px solid rgba(183,196,216,.14);padding:30px 0;font-size:14px}
 .sh footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.sh footer img{height:24px}
+.sh footer img{height:43px}
 .sh footer .fl{display:flex;flex-wrap:wrap;gap:10px 22px}
 .sh footer a:hover{color:#fff}
 /* stats */
@@ -266,11 +266,11 @@
     <a class="hide" href="pricing">Pricing</a>
     <a class="hide" href="support">Support</a>
     <a href="https://app.getsellhop.com/login">Sign in</a>
-    <span class="btn" aria-disabled="true" style="cursor:default">Opening soon</span>
+    <a class="btn" href="pricing">Get started</a>
   </div>
 </div></nav>
 
-<header class="phead"><div class="wrap"><div class="eyebrow">Legal</div><h1>Privacy policy</h1><p>Last updated: December 28, 2026</p></div></header>
+<header class="phead"><div class="wrap"><div class="eyebrow">Legal</div><h1>Privacy policy</h1><p>Last updated: December 31, 2026</p></div></header>
 <section style="padding-top:10px"><div class="wrap prose">
   <p>SellHop is provided by two companies ("we", "us"), each for its own part:</p>
   <ul>
@@ -293,12 +293,13 @@
   <h2>Files you upload</h2>
   <p>Separately from Amazon's data, you can upload reports, invoices, cost sheets, photos and case evidence. Invoices, delivery proofs and other documents can include personal information, such as names, addresses or phone numbers. Please remove or black out anything the feature doesn't need before you upload. Reports you upload for an audit are deleted within 24 hours; files you save to your account stay until you delete them or ask us to (see below).</p>
   <h2>Emails you forward to SellHop</h2>
+  <p>Your files stay yours. SellHop's software reads them only to do the work you asked for in your own store. Nobody at SellHop opens them unless you ask for help with one. We never use your invoices, statements, suppliers, products or costs for our own buying or selling, and never pass them to another seller.</p>
   <p>You can forward Amazon's case emails and your supplier invoices to private addresses SellHop gives your store. We keep Amazon's answer with the case it is about, and file each invoice with its attachments. Other Amazon emails that arrive there, such as orders or marketing, are not stored. We never ask for access to your inbox for this.</p>
   <h2>IP complaints you add to the shared list</h2>
   <p>If you add an IP complaint to SellHop's shared list, other members see the brand, product, type of complaint, month, who filed it and how it ended, never your name or store. Any notice you paste is seen only by the people who check reports and is deleted after 90 days. Nothing is added from your Amazon account by itself.</p>
   <h2>Google accounts you connect</h2>
   <p>If you connect Gmail (Quickmitts LLC), SellHop can only send the emails you approve from your address. It can't read, search or delete anything in your mailbox. Each email it sends carries a reply address that SellHop receives, so the answer reaches your SellHop account. We save the answer, who sent it and when, next to the email it answers. If you forward bounce notices or answers to that address, only the ones about an email SellHop sent for you are kept.</p>
-  <p>If you connect Google Sheets, SellHop can open only the sheets you pick.</p>
+  <p>If you connect Google Sheets, SellHop can open only the sheets you pick. If you share a Google Drive folder with SellHop, SellHop can read that folder and nothing else in your Drive. Once a day it copies new invoices or statements from it into your Files, until you press Stop or unshare the folder.</p>
   <p>We use what we receive from Google only for these features. We don't sell it, use it for advertising, or use it to train AI models. SellHop's use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
   <h2>Bank and card accounts</h2>
   <p>If you connect a bank or card account (Quickmitts LLC), you sign in in Plaid's own window. We receive the accounts you choose and their transactions, never your bank login. When you disconnect, the connection ends at once.</p>
@@ -325,7 +326,7 @@
     <li><strong>Resend</strong>: delivers sign-in and account emails (your email address and the message).</li>
     <li><strong>Google Workspace</strong>: our support inbox, for messages you send to us.</li>
     <li><strong>Discord</strong>: sign-in, for members who choose to sign in with Discord.</li>
-    <li><strong>Google</strong>: only if you connect Google Sheets or back up your files to Google Drive. SellHop sees only the files it makes and the ones you pick.</li>
+    <li><strong>Google</strong>: only if you connect Google Sheets or back up your files to Google Drive. SellHop sees only the files it makes, the ones you pick and a folder you share with it.</li>
     <li><strong>USPS, UPS, FedEx and DHL</strong>: a tracking number, when SellHop checks whether a package was delivered.</li>
     <li><strong>Keepa</strong>: product price and sales history. It receives what is being looked up (product identifiers, barcodes, seller IDs or search filters), never your account details.</li>
     <li><strong>OpenAI and Google (Gemini)</strong>: generate and check product images and video in the creative studio. They receive the photos, product details and instructions you give that feature.</li>
@@ -380,7 +381,7 @@
 <footer><div class="wrap">
   <img src="assets/logo_dark.png" alt="SellHop">
   <div class="fl"><a href="features">Features</a><a href="pricing">Pricing</a><a href="support">Support</a><a href="security">Security</a><a href="privacy">Privacy</a><a href="terms">Terms</a><a href="https://app.getsellhop.com/partners">Partners</a></div>
-  <div>© 2026 SellHop · Quickmitts LLC is the registered Amazon SP-API developer for SellHop. Billing and Amazon Ads services are handled by Miller Market LLC. · <a href="mailto:team@getsellhop.com">team@getsellhop.com</a> · Not affiliated with Amazon</div>
+  <div>© 2027 SellHop · Quickmitts LLC is the registered Amazon SP-API developer for SellHop. Billing and Amazon Ads services are handled by Miller Market LLC. · <a href="mailto:team@getsellhop.com">team@getsellhop.com</a> · Not affiliated with Amazon</div>
 </div></footer>
 </div>
 <script>
@@ -401,5 +402,6 @@
   });
 })();
 </script>
+<script>/* member bar: a day after someone came from a member page */(function(){try{var here=location.pathname.replace(/\/$/,''),q=(location.search.match(/[?&]m=(ecg|academy)(&|$)/)||[])[1]||(here==='/ecg'?'ecg':'');if(q)localStorage.setItem('sh_member',q+'|'+Date.now());var s=(localStorage.getItem('sh_member')||'').split('|');if(!/^(ecg|academy)$/.test(s[0])||Date.now()-Number(s[1])>864e5||here==='/ecg')return;var j='https://app.getsellhop.com/join/'+s[0],w=s[0]==='ecg'?['ECG member?','See your member offer']:['Academy member?','See your member price'];if(s[0]==='academy')document.querySelectorAll('a[data-plan]').forEach(function(a){a.removeAttribute('data-plan');a.href=j});var r=document.querySelector('.sh');if(!r||r.querySelector('.mbar'))return;var b=document.createElement('div');b.className='mbar';b.style.cssText='background:#09182E;color:#fff;text-align:center;padding:10px 16px;font-size:15px;line-height:1.4';b.innerHTML=w[0]+' <a style="color:#5EEAD4;font-weight:700;text-decoration:underline" href="'+j+'">'+w[1]+'</a>';r.insertBefore(b,r.firstChild)}catch(e){}})();</script>
 </body>
 </html>
