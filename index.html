@@ -46,7 +46,9 @@
 .sh .hero h1 span{display:block;color:var(--ui)}
 .sh .hero p.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:640px;margin:0 auto 32px;position:relative}
 .sh .hero .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
-.sh .live{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:0;max-width:860px;margin:34px auto 0;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(12,35,72,.07)}
+.sh .live-head{position:relative;margin:34px auto 10px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ui)}
+.sh .live-head[hidden]{display:none}
+.sh .live{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:0;max-width:860px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(12,35,72,.07)}
 .sh .live[hidden]{display:none}
 .sh .live div{padding:24px 18px}
 .sh .live div+div{border-left:1px solid var(--line)}
@@ -290,12 +292,13 @@
   <div class="ctas"><a class="btn" href="#plans">See plans and pricing</a><a class="btn ghost" href="https://app.getsellhop.com/app?demo=tour&amp;stop=1" target="_blank" rel="noopener">Take the guided tour</a><a class="btn ghost" href="#calc">What Amazon owes you</a><a class="btn ghost" href="#how">How it works</a></div>
   <div class="fine">Never logs into Seller Central · You keep everything Amazon pays back · From $79 a month</div>
 
+  <div class="live-head" id="livehead" hidden>Across all SellHop sellers, live</div>
   <div class="live" id="live" hidden>
     <div><b data-live="found_to_date">$0.00</b><small>found by SellHop in sellers' Amazon records</small></div>
     <div><b data-live="recovered_total">$0.00</b><small>paid back by Amazon so far</small></div>
     <div class="lost"><b data-live="lost_to_date">$0.00</b><small>lost for good before SellHop: nobody filed in time</small></div>
   </div>
-  <div class="live-note" id="livenote" hidden>Live totals across SellHop sellers. They move as Amazon pays. Sellers keep all of it.</div>
+  <div class="live-note" id="livenote" hidden>Totals for every seller using SellHop. They move as Amazon pays. Sellers keep all of it.</div>
 
   <div class="mock" aria-hidden="true">
     <div class="side">
@@ -572,7 +575,7 @@ var run=function(to){var from={},t0=null,ms=1800;els.forEach(function(e){var k=e
 var read=function(){fetch('https://app.getsellhop.com/stats/community',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
   if(!(d.found_to_date>0)||!(d.recovered_total>0))return;
   var moved=false;els.forEach(function(e){var k=e.dataset.live;if(!(d[k]>0)){e.parentNode.style.display='none'}else if(Math.abs((now[k]||0)-d[k])>=0.005)moved=true});
-  box.hidden=false;document.getElementById('livenote').hidden=false;if(moved)run(d);
+  box.hidden=false;document.getElementById('livenote').hidden=false;document.getElementById('livehead').hidden=false;if(moved)run(d);
 }).catch(function(){})};
 read();setInterval(function(){if(!document.hidden)read()},60000);})();
 </script>
