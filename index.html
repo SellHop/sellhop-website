@@ -166,6 +166,16 @@
 .sh .pc .ask{align-self:flex-end;background:var(--ink);color:#fff;border-radius:14px 14px 4px 14px;padding:10px 14px;font-size:14.5px;max-width:92%}
 .sh .pc .ans{background:var(--canvas);border-radius:14px 14px 14px 4px;padding:10px 14px;font-size:14.5px;color:var(--ink)}
 .sh .pc .tg{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--ui);text-transform:uppercase}
+/* connector and extension cards (1 Jan 2027) */
+.sh .cx{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sh .cx.two{grid-template-columns:repeat(2,1fr)}
+.sh .cx>div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.sh .cx .k{font-family:Manrope,Inter,sans-serif;font-weight:800;color:var(--ui);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.sh .cx h3{font-size:19px;margin:8px 0 8px}
+.sh .cx p{font-size:15px;color:var(--muted);margin:0}
+.sh .asks{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.sh .asks span{background:var(--ink);color:#fff;border-radius:14px 14px 4px 14px;padding:9px 14px;font-size:14.5px}
+.sh .incl{display:inline-block;background:#CCFBF1;color:var(--ui);font-weight:700;border-radius:999px;padding:6px 14px;font-size:14px;margin-top:14px}
 /* calculator */
 .sh .calc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:34px}
 .sh .calc label.h{display:block;font-family:Manrope,Inter,sans-serif;font-weight:700;margin-bottom:10px}
@@ -190,6 +200,7 @@
 .sh .never{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .sh .never div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-size:16px;font-weight:500}
 .sh .never div:before{content:"Never ";color:var(--ui);font-weight:700}
+@media (max-width:1100px){.sh .cx{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:860px){
   .sh .stats{grid-template-columns:repeat(2,1fr)}
   .sh .prompts,.sh .steps,.sh .never,.sh .calc{grid-template-columns:1fr}
@@ -199,7 +210,7 @@
   .sh .mock{grid-template-columns:1fr}
   .sh .mock .side{display:none}
   .sh .mock .kpis{grid-template-columns:repeat(2,1fr)}
-  .sh .pains,.sh .grid3,.sh .plans,.sh .faqgrid{grid-template-columns:1fr}
+  .sh .pains,.sh .grid3,.sh .plans,.sh .faqgrid,.sh .cx,.sh .cx.two{grid-template-columns:1fr}
   .sh .faqgrid{gap:10px}
   .sh section{padding:68px 0}
   .sh .plan.pop{order:-1}
@@ -354,6 +365,37 @@
     <div class="pc"><span class="tg">Operate</span><div class="ask">What do I need to reorder this week?</div><div class="ans">Restock list with order-by dates, quantities and cash needed.</div></div>
   </div>
   <p class="disc">Any of these can also run on a schedule, so the work is done before you log in.</p>
+</div></section>
+
+<section id="connector" style="padding-top:20px"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Works inside your AI</div>
+    <h2>A connector for Claude and ChatGPT, on every plan</h2>
+    <p>Plenty of tools now hand your AI a pile of numbers. SellHop's connector (an MCP server) hands it your numbers, the method for the job and the history of your store, then saves the finished work where you can find it.</p>
+    <span class="incl">Included on Launch, Operate and Scale</span>
+  </div>
+  <div class="cx">
+    <div><div class="k">Your numbers</div><h3>It knows your store</h3><p>Sales, fees, stock, costs, cases and ads from your connected Amazon account. Ask how the month went and the answer is your real profit, not a guess.</p></div>
+    <div><div class="k">The method</div><h3>It knows how the job is done</h3><p>Reimbursement audits, case replies, ungating packets, supplier checks and ad reviews each follow a tested playbook. We keep them current, so your AI always runs today's version.</p></div>
+    <div><div class="k">The history</div><h3>It remembers</h3><p>Every case and how it ended, your purchases and costs, the ad changes you made and what they did. A new chat starts from what your store already knows.</p></div>
+    <div><div class="k">The work</div><h3>It finishes and files it</h3><p>Case text, proof packets, upload files and reports land on your SellHop pages, ready to review. You submit. Nothing is sent to Amazon for you.</p></div>
+  </div>
+  <div class="asks">
+    <span>How did I do this month?</span><span>What does Amazon owe me?</span><span>What should I reorder this week?</span><span>Review my ads and make the upload file.</span><span>Is this supplier legit?</span><span>Can I get approved for this brand?</span>
+  </div>
+  <p class="disc">What the connector can do follows your plan. It needs a Claude or ChatGPT plan that allows connectors.</p>
+</div></section>
+
+<section id="extension" style="padding-top:20px"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow">In your browser</div>
+    <h2>Source from any page, with AI one click away</h2>
+    <p>The SellHop extension puts profit, rank, sellers and your buying rules on every Amazon listing. Two things most sellers don't expect:</p>
+  </div>
+  <div class="cx two">
+    <div><div class="k">Scan this page</div><h3>Every product on a store's page, matched to Amazon</h3><p>Open a retailer's or supplier's page and press once. SellHop reads the products on it and looks each one up on Amazon, so you check a whole page of deals instead of one product at a time.</p></div>
+    <div><div class="k">Ask Claude or ChatGPT</div><h3>The question is written for you</h3><p>On any product, one button writes the sourcing question with that product's numbers and opens your AI. It is asked to find where to buy it from the brand or an authorized distributor, and to check it is the same item.</p></div>
+  </div>
 </div></section>
 
 <section><div class="wrap">
